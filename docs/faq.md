@@ -43,7 +43,7 @@ Yes. The width follows your page, from about 320 pixels up.
 
 ## Can I change the colors?
 
-You can choose light, dark, or the reader's own setting. See [light or dark](how-to-add.md#light-or-dark).
+You can choose light, dark, or the reader's own setting. See [light, dark or automatic](light-and-dark.md).
 
 ## Can the calculator open with my example?
 

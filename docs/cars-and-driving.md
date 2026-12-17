@@ -4,6 +4,11 @@ Sales tax, title and registration, excise tax, payments and mileage. Copy a bloc
 
 [Back to the list](../README.md) · [How to add a calculator to your site](how-to-add.md) · [One state only](states.md)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../images/car-sales-tax-calculator-light.png">
+  <img alt="Car sales tax calculator for a $35,000 car in Texas" src="../images/car-sales-tax-calculator-dark.png" width="620">
+</picture>
+
 - [Car Sales Tax Calculator](#car-sales-tax-calculator)
 - [Tax, Title and License Calculator](#tax-title-and-license-calculator)
 - [Car Payment Calculator](#car-payment-calculator)

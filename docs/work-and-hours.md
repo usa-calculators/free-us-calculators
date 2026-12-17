@@ -4,6 +4,11 @@ Hours, time cards, overtime pay, PTO, paydays and raises. Copy a block and paste
 
 [Back to the list](../README.md) · [How to add a calculator to your site](how-to-add.md) · [One state only](states.md)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../images/time-card-calculator-light.png">
+  <img alt="Time card calculator with a week of clock-in and clock-out times" src="../images/time-card-calculator-dark.png" width="620">
+</picture>
+
 - [Overtime Calculator](#overtime-calculator)
 - [Minimum Wage by State 2026–2027](#minimum-wage-by-state-20262027)
 - [Time Card Calculator](#time-card-calculator)

@@ -15,6 +15,7 @@ You can also choose the calculator, the state and the colors on the [embed page]
 | Wix | Add → Embed code → Embed HTML, then paste the code |
 | Webflow | Drag in an Embed element and paste the code |
 | Ghost | Insert an HTML card and paste the code |
+| Shopify, Blogger, Google Sites, Notion | See [site builders](site-builders.md) |
 | Your own HTML | Paste the code into the page. See [examples/basic.html](../examples/basic.html) |
 | React | Use [components/UsaCalculator.jsx](../components/UsaCalculator.jsx) |
 
@@ -37,6 +38,8 @@ The calculator follows the reader's device. To keep one look, add `?t=light` or 
 ```
 https://usa-calculators.com/widget/paycheck-calculator/?t=dark
 ```
+
+More about this, including sites with their own switch: [light, dark or automatic](light-and-dark.md).
 
 ## Start with your own example
 

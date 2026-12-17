@@ -16,6 +16,11 @@ https://usa-calculators.com/widget/paycheck-calculator/new-york/
 | [Minimum Wage by State 2026–2027](https://usa-calculators.com/minimum-wage/) | `https://usa-calculators.com/widget/minimum-wage/STATE/` |
 | [Car Sales Tax Calculator](https://usa-calculators.com/car-sales-tax-calculator/) | `https://usa-calculators.com/widget/car-sales-tax-calculator/STATE/` |
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../images/overtime-calculator-light.png">
+  <img alt="Overtime calculator for California" src="../images/overtime-calculator-dark.png" width="620">
+</picture>
+
 Example: take-home pay in Ohio.
 
 ```html

@@ -4,6 +4,11 @@ Growth, gifts and tax for children's Trump Accounts. Copy a block and paste it i
 
 [Back to the list](../README.md) · [How to add a calculator to your site](how-to-add.md) · [One state only](states.md)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../images/trump-account-calculator-light.png">
+  <img alt="Trump Account calculator with the balance at 18" src="../images/trump-account-calculator-dark.png" width="620">
+</picture>
+
 - [Trump Account Calculator](#trump-account-calculator)
 - [Trump Account Gift Finder](#trump-account-gift-finder)
 - [SpaceX Shares Calculator](#spacex-shares-calculator)

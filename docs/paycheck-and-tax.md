@@ -4,6 +4,11 @@ Take-home pay, withholding, bonuses, tips, overtime and self-employment tax. Cop
 
 [Back to the list](../README.md) · [How to add a calculator to your site](how-to-add.md) · [One state only](states.md)
 
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="../images/paycheck-calculator-light.png">
+  <img alt="Paycheck calculator with a $75,000 salary in Texas" src="../images/paycheck-calculator-dark.png" width="620">
+</picture>
+
 - [Paycheck Calculator](#paycheck-calculator)
 - [Income Tax Calculator](#income-tax-calculator)
 - [Bonus Tax Calculator](#bonus-tax-calculator)

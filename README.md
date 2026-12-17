@@ -5,9 +5,13 @@ Copy-paste code for 40 calculators from [USA Calculators](https://usa-calculator
 - Free for blogs, newsrooms, schools, HR pages and company sites. No sign-up and no API key.
 - Rules for 2026 and 2027. When a tax rate or a minimum wage changes, the calculator on your page changes too.
 - Only the calculator appears in the frame: no ads and no menus.
+- Light, dark or automatic look.
 - Nothing a reader types leaves their browser.
 
-![Paycheck calculator: a $75,000 salary in Texas and the take-home pay](images/paycheck-calculator.png)
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="images/paycheck-calculator-light.png">
+  <img alt="Paycheck calculator: a $75,000 salary in Texas and the take-home pay" src="images/paycheck-calculator-dark.png" width="620">
+</picture>
 
 ## Quick start
 
@@ -21,6 +25,15 @@ Paste this into an HTML block on your page:
 Step-by-step help for WordPress, Wix, Squarespace, Webflow, Ghost and React: [How to add a calculator](docs/how-to-add.md).
 
 On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md). Other questions are answered in the [FAQ](docs/faq.md).
+
+## Guides
+
+- [How a US paycheck is calculated, step by step](guides/how-a-paycheck-is-calculated.md), with the 2026 and 2027 tables and working code
+- [Minimum wage in 2027: 16 states go up on January 1](guides/minimum-wage-2027.md)
+- [Overtime rules that differ by state](guides/overtime-rules-by-state.md)
+- [Use the state data in Google Sheets, Python or JavaScript](guides/use-the-data.md)
+- [WordPress](docs/wordpress.md) · [Wix, Squarespace, Shopify and other site builders](docs/site-builders.md)
+- [Light, dark or automatic look](docs/light-and-dark.md) · [All settings](docs/settings.md) · [What changed](CHANGELOG.md)
 
 ## Which calculator fits your site
 
@@ -111,6 +124,10 @@ Building a tool or a plugin? [calculators.json](calculators.json) has the name, 
 ## Open data
 
 The [data](data/) folder has four CSV files with one row per state: minimum wage, overtime rules, final paycheck deadlines, and vacation payout, breaks and paydays. Each row has a link to its source.
+
+## Ready for 2027
+
+Rules for January 2027 are already in the calculators: the new federal tables, the Social Security limit of $192,300 and the 2027 minimum wages. If a calculator is already on your page, you don't have to change anything.
 
 ## Where the numbers come from
 
