@@ -4,7 +4,7 @@
 2. Paste the code where the calculator should appear.
 3. Save the page and look at it on your phone and on your computer.
 
-You can also choose the calculator, the state and the colors on the [embed page](https://usa-calculators.com/embed/) and copy the finished code there.
+You can also choose the calculator, the state and the colors on the [embed page](https://usa-calculators.com/embed/) and copy the finished code there, with a live preview.
 
 ## Where to paste it
 

@@ -19,7 +19,7 @@ Sales tax, title and registration, excise tax, payments and mileage. Copy a bloc
 Sales tax and fees on a car, by state. [Open it](https://usa-calculators.com/car-sales-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/" title="Car Sales Tax Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/" title="Car Sales Tax Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Sales Tax Calculator by <a href="https://usa-calculators.com/car-sales-tax-calculator/">USA Calculators</a></p>
 ```
 
@@ -37,7 +37,7 @@ Tax, title and registration on a car, by state. [Open it](https://usa-calculator
 Monthly car payment with tax and fees included. [Open it](https://usa-calculators.com/car-payment-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2500" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Payment Calculator by <a href="https://usa-calculators.com/car-payment-calculator/">USA Calculators</a></p>
 ```
 
@@ -46,7 +46,7 @@ Monthly car payment with tax and fees included. [Open it](https://usa-calculator
 The federal car loan interest deduction, 2025–2028. [Open it](https://usa-calculators.com/car-loan-interest-deduction-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/" title="Car Loan Interest Deduction Calculator" width="100%" height="2000" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/" title="Car Loan Interest Deduction Calculator" width="100%" height="2100" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Loan Interest Deduction Calculator by <a href="https://usa-calculators.com/car-loan-interest-deduction-calculator/">USA Calculators</a></p>
 ```
 
@@ -55,7 +55,7 @@ The federal car loan interest deduction, 2025–2028. [Open it](https://usa-calc
 IRS standard mileage rates for business, medical and charity. [Open it](https://usa-calculators.com/mileage-reimbursement-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/mileage-reimbursement-calculator/" title="Mileage Reimbursement Calculator" width="100%" height="1350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/mileage-reimbursement-calculator/" title="Mileage Reimbursement Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Mileage Reimbursement Calculator by <a href="https://usa-calculators.com/mileage-reimbursement-calculator/">USA Calculators</a></p>
 ```
 
@@ -73,7 +73,7 @@ Fuel cost of a trip and cost per mile. [Open it](https://usa-calculators.com/gas
 Massachusetts motor vehicle excise bill. [Open it](https://usa-calculators.com/massachusetts-car-excise-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/" title="Massachusetts Car Excise Tax Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/" title="Massachusetts Car Excise Tax Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Massachusetts Car Excise Tax Calculator by <a href="https://usa-calculators.com/massachusetts-car-excise-tax-calculator/">USA Calculators</a></p>
 ```
 
@@ -82,7 +82,7 @@ Massachusetts motor vehicle excise bill. [Open it](https://usa-calculators.com/m
 Maine motor vehicle excise tax by year. [Open it](https://usa-calculators.com/maine-car-excise-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/maine-car-excise-tax-calculator/" title="Maine Car Excise Tax Calculator" width="100%" height="1500" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/maine-car-excise-tax-calculator/" title="Maine Car Excise Tax Calculator" width="100%" height="1550" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Maine Car Excise Tax Calculator by <a href="https://usa-calculators.com/maine-car-excise-tax-calculator/">USA Calculators</a></p>
 ```
 

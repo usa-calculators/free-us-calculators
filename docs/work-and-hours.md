@@ -21,7 +21,7 @@ Hours, time cards, overtime pay, PTO, paydays and raises. Copy a block and paste
 Overtime pay with federal and state rules. [Open it](https://usa-calculators.com/overtime-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/overtime-calculator/" title="Overtime Calculator" width="100%" height="1800" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/overtime-calculator/" title="Overtime Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Overtime Calculator by <a href="https://usa-calculators.com/overtime-calculator/">USA Calculators</a></p>
 ```
 
@@ -48,7 +48,7 @@ Weekly hours with lunch breaks and overtime. [Open it](https://usa-calculators.c
 Hours and minutes between two times. [Open it](https://usa-calculators.com/hours-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/hours-calculator/" title="Hours Calculator" width="100%" height="1150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/hours-calculator/" title="Hours Calculator" width="100%" height="1200" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Hours Calculator by <a href="https://usa-calculators.com/hours-calculator/">USA Calculators</a></p>
 ```
 
@@ -84,7 +84,7 @@ Minutes to decimal hours for payroll. [Open it](https://usa-calculators.com/minu
 24-hour time to 12-hour AM/PM and back. [Open it](https://usa-calculators.com/military-time/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/military-time/" title="Military Time Converter" width="100%" height="1300" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/military-time/" title="Military Time Converter" width="100%" height="1200" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Military Time Converter by <a href="https://usa-calculators.com/military-time/">USA Calculators</a></p>
 ```
 
@@ -111,6 +111,6 @@ Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calcula
 A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com/raise-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/raise-calculator/" title="Raise Calculator" width="100%" height="1500" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/raise-calculator/" title="Raise Calculator" width="100%" height="1550" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Raise Calculator by <a href="https://usa-calculators.com/raise-calculator/">USA Calculators</a></p>
 ```

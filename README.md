@@ -7,12 +7,14 @@ Copy-paste code for 40 calculators from [USA Calculators](https://usa-calculator
 - Only the calculator appears in the frame: no ads and no menus.
 - Nothing a reader types leaves their browser.
 
+![Paycheck calculator: a $75,000 salary in Texas and the take-home pay](images/paycheck-calculator.png)
+
 ## Quick start
 
 Paste this into an HTML block on your page:
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1800" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 
@@ -103,6 +105,8 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [Trump Account at 18 Calculator](https://usa-calculators.com/trump-account/at-18/) | What is left after tax when the money comes out |
 
 Six of them also come in [versions for a single state](docs/states.md), such as a paycheck calculator for Texas.
+
+Building a tool or a plugin? [calculators.json](calculators.json) has the name, address, height and code of every calculator.
 
 ## Open data
 
