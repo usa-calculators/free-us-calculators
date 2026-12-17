@@ -13,7 +13,7 @@ https://usa-calculators.com/widget/paycheck-calculator/new-york/
 | [Income Tax Calculator](https://usa-calculators.com/income-tax-calculator/) | `https://usa-calculators.com/widget/income-tax-calculator/STATE/` |
 | [Bonus Tax Calculator](https://usa-calculators.com/bonus-tax-calculator/) | `https://usa-calculators.com/widget/bonus-tax-calculator/STATE/` |
 | [Overtime Calculator](https://usa-calculators.com/overtime-calculator/) | `https://usa-calculators.com/widget/overtime-calculator/STATE/` |
-| [Minimum Wage by State 2026–2027](https://usa-calculators.com/minimum-wage/) | `https://usa-calculators.com/widget/minimum-wage/STATE/` |
+| [Minimum Wage by State](https://usa-calculators.com/minimum-wage/) | `https://usa-calculators.com/widget/minimum-wage/STATE/` |
 | [Car Sales Tax Calculator](https://usa-calculators.com/car-sales-tax-calculator/) | `https://usa-calculators.com/widget/car-sales-tax-calculator/STATE/` |
 
 <picture>

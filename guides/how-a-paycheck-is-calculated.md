@@ -2,6 +2,8 @@
 
 A $75,000 salary paid every two weeks, single filer, Texas (no state income tax). In 2026 the check is **$2,368.94**. In 2027 it is **$2,379.73**.
 
+The steps are the same every year. Only the numbers in the tables change. This example uses the tables for 2026 and 2027; for a later year, take them from the newest Publication 15-T.
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="../images/paycheck-calculator-light.png">
   <img alt="Paycheck calculator: $75,000 in Texas, $2,368.94 every two weeks" src="../images/paycheck-calculator-dark.png" width="620">

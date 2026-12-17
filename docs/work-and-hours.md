@@ -10,7 +10,7 @@ Hours, time cards, overtime pay, PTO, paydays and raises. Copy a block and paste
 </picture>
 
 - [Overtime Calculator](#overtime-calculator)
-- [Minimum Wage by State 2026–2027](#minimum-wage-by-state-20262027)
+- [Minimum Wage by State](#minimum-wage-by-state)
 - [Time Card Calculator](#time-card-calculator)
 - [Hours Calculator](#hours-calculator)
 - [Hourly to Salary Calculator](#hourly-to-salary-calculator)
@@ -18,7 +18,7 @@ Hours, time cards, overtime pay, PTO, paydays and raises. Copy a block and paste
 - [Minutes to Decimal Hours Converter](#minutes-to-decimal-hours-converter)
 - [Military Time Converter](#military-time-converter)
 - [PTO Calculator](#pto-calculator)
-- [Payroll Calendar 2027](#payroll-calendar-2027)
+- [Payroll Calendar](#payroll-calendar)
 - [Raise Calculator](#raise-calculator)
 
 ## Overtime Calculator
@@ -30,13 +30,13 @@ Overtime pay with federal and state rules. [Open it](https://usa-calculators.com
 <p>Overtime Calculator by <a href="https://usa-calculators.com/overtime-calculator/">USA Calculators</a></p>
 ```
 
-## Minimum Wage by State 2026–2027
+## Minimum Wage by State
 
-Minimum wage by state, 2026 and 2027. [Open it](https://usa-calculators.com/minimum-wage/) · [versions for one state](states.md)
+Current minimum wage in every state and the next increase. [Open it](https://usa-calculators.com/minimum-wage/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/minimum-wage/" title="Minimum Wage by State 2026–2027" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Minimum Wage by State 2026–2027 by <a href="https://usa-calculators.com/minimum-wage/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/minimum-wage/" title="Minimum Wage by State" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>Minimum Wage by State by <a href="https://usa-calculators.com/minimum-wage/">USA Calculators</a></p>
 ```
 
 ## Time Card Calculator
@@ -102,13 +102,13 @@ Paid time off accrual per pay period. [Open it](https://usa-calculators.com/pto-
 <p>PTO Calculator by <a href="https://usa-calculators.com/pto-calculator/">USA Calculators</a></p>
 ```
 
-## Payroll Calendar 2027
+## Payroll Calendar
 
 Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calculators.com/payroll-calendar/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar 2027" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Payroll Calendar 2027 by <a href="https://usa-calculators.com/payroll-calendar/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>Payroll Calendar by <a href="https://usa-calculators.com/payroll-calendar/">USA Calculators</a></p>
 ```
 
 ## Raise Calculator

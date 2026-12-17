@@ -3,7 +3,7 @@
 Settings go at the end of the frame address, after `?`. Join several with `&`. Readers can still change every field.
 
 ```
-https://usa-calculators.com/widget/paycheck-calculator/?state=ohio&salary=75000&year=2027
+https://usa-calculators.com/widget/paycheck-calculator/?state=ohio&salary=75000
 ```
 
 ## For every calculator
@@ -23,7 +23,7 @@ https://usa-calculators.com/widget/paycheck-calculator/?state=ohio&salary=75000&
 | `hours` | Hours a week | `hours=40` |
 | `period` | `weekly`, `biweekly`, `semimonthly`, `monthly` | `period=weekly` |
 | `status` | `single`, `mfj` (married filing jointly), `hoh` (head of household) | `status=mfj` |
-| `year` | `2026`, `2027` | `year=2027` |
+| `year` | A tax year from the switch in the calculator. Without it, the calculator picks the year itself | `year=2027` |
 
 An hourly worker in Texas:
 

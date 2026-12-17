@@ -23,7 +23,7 @@ Yes, for six calculators: paycheck, income tax, bonus tax, overtime, minimum wag
 
 ## Who updates the tax rates?
 
-We do. The calculator on your page loads from usa-calculators.com, so it changes when the rules change. You don't replace the code every January.
+We do. The calculator on your page loads from usa-calculators.com, so it changes when the rules change. You don't replace the code every year.
 
 ## What happens to the numbers my readers type?
 
@@ -55,6 +55,6 @@ Federal withholding uses the percentage method in IRS Publication 15-T. State wi
 
 ## May I host the calculators on my own server?
 
-No, please use the code. A copy would stop getting the new rates. The [data files](../data/README.md) are different: you can download and reuse them under CC BY 4.0.
+No, please use the code. A copy would stop getting the new rates. The [data files](data.md) are different: you can download and reuse them under CC BY 4.0.
 
 [All calculators](../README.md)

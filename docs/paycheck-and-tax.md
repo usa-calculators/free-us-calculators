@@ -12,7 +12,7 @@ Take-home pay, withholding, bonuses, tips, overtime and self-employment tax. Cop
 - [Paycheck Calculator](#paycheck-calculator)
 - [Income Tax Calculator](#income-tax-calculator)
 - [Bonus Tax Calculator](#bonus-tax-calculator)
-- [2027 Paycheck Change Calculator](#2027-paycheck-change-calculator)
+- [Paycheck Change Calculator](#paycheck-change-calculator)
 - [W-4 Withholding Calculator](#w-4-withholding-calculator)
 - [Gross-Up Calculator](#gross-up-calculator)
 - [Severance Pay Tax Calculator](#severance-pay-tax-calculator)
@@ -52,13 +52,13 @@ How much of a bonus is withheld, by state. [Open it](https://usa-calculators.com
 <p>Bonus Tax Calculator by <a href="https://usa-calculators.com/bonus-tax-calculator/">USA Calculators</a></p>
 ```
 
-## 2027 Paycheck Change Calculator
+## Paycheck Change Calculator
 
-How a paycheck changes from 2026 to 2027, by state. [Open it](https://usa-calculators.com/guides/paycheck-changes/)
+How a paycheck changes from this year to the next, by state. [Open it](https://usa-calculators.com/guides/paycheck-changes/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/guides/paycheck-changes/" title="2027 Paycheck Change Calculator" width="100%" height="1050" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>2027 Paycheck Change Calculator by <a href="https://usa-calculators.com/guides/paycheck-changes/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/guides/paycheck-changes/" title="Paycheck Change Calculator" width="100%" height="1050" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>Paycheck Change Calculator by <a href="https://usa-calculators.com/guides/paycheck-changes/">USA Calculators</a></p>
 ```
 
 ## W-4 Withholding Calculator

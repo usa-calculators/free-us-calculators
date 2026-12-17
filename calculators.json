@@ -30,14 +30,14 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/bonus-tax-calculator/\" title=\"Bonus Tax Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Bonus Tax Calculator by <a href=\"https://usa-calculators.com/bonus-tax-calculator/\">USA Calculators</a></p>"
   },
   {
-    "name": "2027 Paycheck Change Calculator",
-    "description": "How a paycheck changes from 2026 to 2027, by state",
+    "name": "Paycheck Change Calculator",
+    "description": "How a paycheck changes from this year to the next, by state",
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/guides/paycheck-changes/",
     "frame": "https://usa-calculators.com/widget/guides/paycheck-changes/",
     "height": 1050,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/guides/paycheck-changes/\" title=\"2027 Paycheck Change Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>2027 Paycheck Change Calculator by <a href=\"https://usa-calculators.com/guides/paycheck-changes/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/guides/paycheck-changes/\" title=\"Paycheck Change Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Paycheck Change Calculator by <a href=\"https://usa-calculators.com/guides/paycheck-changes/\">USA Calculators</a></p>"
   },
   {
     "name": "W-4 Withholding Calculator",
@@ -160,14 +160,14 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/\" title=\"Overtime Calculator\" width=\"100%\" height=\"1600\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Overtime Calculator by <a href=\"https://usa-calculators.com/overtime-calculator/\">USA Calculators</a></p>"
   },
   {
-    "name": "Minimum Wage by State 2026–2027",
-    "description": "Minimum wage by state, 2026 and 2027",
+    "name": "Minimum Wage by State",
+    "description": "Current minimum wage in every state and the next increase",
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/minimum-wage/",
     "frame": "https://usa-calculators.com/widget/minimum-wage/",
     "height": 1400,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/minimum-wage/\" title=\"Minimum Wage by State 2026–2027\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Minimum Wage by State 2026–2027 by <a href=\"https://usa-calculators.com/minimum-wage/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/minimum-wage/\" title=\"Minimum Wage by State\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Minimum Wage by State by <a href=\"https://usa-calculators.com/minimum-wage/\">USA Calculators</a></p>"
   },
   {
     "name": "Time Card Calculator",
@@ -240,14 +240,14 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/pto-calculator/\" title=\"PTO Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Calculator by <a href=\"https://usa-calculators.com/pto-calculator/\">USA Calculators</a></p>"
   },
   {
-    "name": "Payroll Calendar 2027",
+    "name": "Payroll Calendar",
     "description": "Paydays for weekly, biweekly and semi-monthly pay",
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/payroll-calendar/",
     "frame": "https://usa-calculators.com/widget/payroll-calendar/",
     "height": 1650,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/payroll-calendar/\" title=\"Payroll Calendar 2027\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Payroll Calendar 2027 by <a href=\"https://usa-calculators.com/payroll-calendar/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/payroll-calendar/\" title=\"Payroll Calendar\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Payroll Calendar by <a href=\"https://usa-calculators.com/payroll-calendar/\">USA Calculators</a></p>"
   },
   {
     "name": "Raise Calculator",

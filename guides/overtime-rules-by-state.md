@@ -40,7 +40,7 @@ California counts 2 extra hours on each of the four long days. The same hour is 
 
 ## Salaried workers
 
-The federal salary level for exempt workers is $684 a week. Alaska, California, Colorado, Hawaii, Maine, New York and Washington set a higher one. The amounts are in [overtime_rules.csv](../data/overtime_rules.csv), with a source for each state.
+Some salaried workers are exempt from overtime when they earn more than a set amount. Several states set a higher amount than federal law, and it often changes in January. The current figures are in the [list by state](https://usa-calculators.com/guides/overtime-exempt-salary-by-state/).
 
 ## Calculator
 
