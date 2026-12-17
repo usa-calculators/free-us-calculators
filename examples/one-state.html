@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Example: overtime calculator for California</title>
+<style>body{font:17px/1.6 system-ui,sans-serif;max-width:760px;margin:2rem auto;padding:0 1rem}</style>
+</head>
+<body>
+<h1>Overtime in California</h1>
+<p>California counts overtime by the day as well as by the week.</p>
+<iframe src="https://usa-calculators.com/widget/overtime-calculator/california/" title="California Overtime Calculator" width="100%" height="1800" loading="lazy" style="border:0;width:100%;max-width:760px" data-usacalc></iframe>
+<p>California Overtime Calculator by <a href="https://usa-calculators.com/overtime-calculator/california/">USA Calculators</a></p>
+<script>
+addEventListener("message",function(e){if(e.origin!=="https://usa-calculators.com"||!e.data||e.data.type!=="usacalc:height")return;var h=Math.min(6000,Math.max(300,Number(e.data.h)||0));document.querySelectorAll("iframe[data-usacalc]").forEach(function(f){if(f.contentWindow===e.source)f.style.height=h+"px"})});
+</script>
+</body>
+</html>

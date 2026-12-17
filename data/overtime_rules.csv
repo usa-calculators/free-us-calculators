@@ -1,0 +1,52 @@
+state,abbr,weekly_overtime_after_hours,daily_overtime_after_hours,daily_double_time_after_hours,seventh_day_rule,exempt_salary_min_weekly_usd,exempt_salary_set_by,details,source_url
+Alabama,AL,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Alaska,AK,40,8,,no,1120.0,state,1.5x for hours over 8 in a workday and over 40 in a workweek (AS 23.10.060).,https://www.labor.alaska.gov/lss/forms/General-Industry.pdf?q=012326
+Arizona,AZ,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Arkansas,AR,40,,,no,684.0,federal,State overtime after 40 hours/week (Ark. Code §11-4-211); applies to employers of 4+ employees.,https://www.dol.gov/agencies/whd/minimum-wage/state
+California,CA,40,8,12,yes,1352.0,state,"1.5x after 8 hours/day and 40/week; 2x after 12 hours/day; 7th consecutive workday in a workweek: 1.5x first 8 hours, 2x over 8 (Lab. Code §510).",https://www.dol.gov/agencies/whd/minimum-wage/state
+Colorado,CO,40,12,,no,1111.23,state,"1.5x after 40 hours/week, or 12 hours per workday, or 12 consecutive hours regardless of workday (COMPS Rule 4).",https://cdle.colorado.gov/sites/cdle/files/2026_comps_order_poster_english_%5Baccessible%5D.pdf
+Connecticut,CT,40,,,no,684.0,federal,Overtime after 40 hours/week (Conn. Gen. Stat. §31-76c).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Delaware,DE,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+District of Columbia,DC,40,,,no,684.0,federal,Overtime after 40 hours/week (D.C. Code §32-1003(c)).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Florida,FL,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Georgia,GA,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Hawaii,HI,40,,,no,923.08,state,"Overtime after 40 hours/week (HRS §387-3). Employees guaranteed $4,000+/month are excluded from the state wage-hour law (HRS §387-1); FLSA still applies.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Idaho,ID,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Illinois,IL,40,,,no,684.0,federal,Overtime after 40 hours/week (820 ILCS 105/4a).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Indiana,IN,40,,,no,684.0,federal,State overtime after 40 hours/week (IC 22-2-2-4) for employers of 2+ employees not covered by FLSA.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Iowa,IA,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Kansas,KS,46,,,no,684.0,federal,State overtime after 46 hours/week (K.S.A. 44-1204) for employers not covered by FLSA; FLSA 40-hour rule applies otherwise.,https://www.ksrevisor.gov/statutes/chapters/ch44/044_012_0004.html
+Kentucky,KY,40,,,yes,684.0,federal,Overtime after 40 hours/week (KRS 337.285); 1.5x for time worked on the 7th day if employee works all 7 days of a workweek (KRS 337.050).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Louisiana,LA,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Maine,ME,40,,,no,871.15,state,Overtime after 40 hours/week (26 M.R.S. §664(3)).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Maryland,MD,40,,,no,684.0,federal,Overtime after 40 hours/week (Md. Lab. & Empl. §3-420).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Massachusetts,MA,40,,,no,684.0,federal,Overtime after 40 hours/week (M.G.L. c.151 §1A).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Michigan,MI,40,,,no,684.0,federal,Overtime after 40 hours/week (MCL 408.934a).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Minnesota,MN,48,,,no,684.0,federal,State overtime after 48 hours/week (Minn. Stat. §177.25); FLSA 40-hour rule applies to FLSA-covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Mississippi,MS,40,,,no,684.0,federal,"No state overtime law; FLSA (40 hours/week, 1.5x) applies to covered employers.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Missouri,MO,40,,,no,684.0,federal,Overtime after 40 hours/week (RSMo 290.505).,https://www.dol.gov/agencies/whd/minimum-wage/state
+Montana,MT,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+Nebraska,NE,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Nevada,NV,40,8,,no,684.0,federal,Daily overtime (1.5x) for hours over 8 in a workday applies only to employees paid less than 1.5x the state minimum wage (FAQ: under $18.00/hour); all non-exempt employees get 1.5x over 40/week. A mutually agreed 4x10 schedule avoids daily OT (NRS 608.018).,https://www.leg.state.nv.us/Division/Legal/Lawlibrary/NRS/NRS-608.html
+New Hampshire,NH,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+New Jersey,NJ,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+New Mexico,NM,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+New York,NY,40,,,no,1199.1,state,"1.5x over 40/week; residential (live-in) employees over 44/week. Executive/administrative exemption requires a regional salary minimum (2026: $1,275.00/wk NYC/Long Island/Westchester; $1,199.10/wk rest of state).",https://www.dol.gov/agencies/whd/minimum-wage/state
+North Carolina,NC,40,,,no,684.0,federal,Overtime after 40 hours a week; employees of seasonal amusement or recreational establishments are exempt from state overtime (G.S. 95-25.14(c)(8)).,https://www.dol.gov/agencies/whd/minimum-wage/state
+North Dakota,ND,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+Ohio,OH,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+Oklahoma,OK,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Oregon,OR,40,,,no,684.0,federal,"1.5x over 40/week. Daily overtime after 10 hours/day in mills, factories and manufacturing establishments and nonfarm canneries, driers and packing plants (excl. sawmills, planing mills, shingle mills, logging camps) — per DOL table.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Pennsylvania,PA,40,,,no,684.0,federal,"1.5x over 40/week (PA Minimum Wage Act). PA's 2020 higher white-collar salary regulation was repealed effective Sept 7, 2021, so the federal $684/week threshold applies.",https://www.dol.gov/agencies/whd/minimum-wage/state
+Rhode Island,RI,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40; time-and-a-half for Sunday and holiday work in retail and certain other businesses under separate laws.,https://www.dol.gov/agencies/whd/minimum-wage/state
+South Carolina,SC,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+South Dakota,SD,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Tennessee,TN,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Texas,TX,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Utah,UT,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Vermont,VT,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+Virginia,VA,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
+Washington,WA,40,,,no,1541.7,state,"1.5x over 40/week. 2026 exempt EAP salary minimum: $1,541.70/week (2.25x the $17.13 state minimum wage), all employer sizes. 2027: $1,595.70 (1-50 employees) / $1,773.00 (51+).",https://www.lni.wa.gov/OvertimeRulemaking
+West Virginia,WV,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+Wisconsin,WI,40,,,no,684.0,federal,State premium pay (DOL table): Weekly - 40,https://www.dol.gov/agencies/whd/minimum-wage/state
+Wyoming,WY,40,,,no,684.0,federal,No state overtime provision listed in the DOL table; FLSA 40-hour rule applies to covered employers.,https://www.dol.gov/agencies/whd/minimum-wage/state
