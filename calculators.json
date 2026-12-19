@@ -150,6 +150,16 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/underpayment-penalty-calculator/\" title=\"Underpayment Penalty Calculator\" width=\"100%\" height=\"1850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Underpayment Penalty Calculator by <a href=\"https://usa-calculators.com/underpayment-penalty-calculator/\">USA Calculators</a></p>"
   },
   {
+    "name": "Tax Refund Calculator",
+    "description": "Your refund or what you owe at filing",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/tax-refund-calculator/",
+    "frame": "https://usa-calculators.com/widget/tax-refund-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/tax-refund-calculator/\" title=\"Tax Refund Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax Refund Calculator by <a href=\"https://usa-calculators.com/tax-refund-calculator/\">USA Calculators</a></p>"
+  },
+  {
     "name": "Overtime Calculator",
     "description": "Overtime pay with federal and state rules",
     "topic": "Work and hours",
@@ -240,14 +250,34 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/pto-calculator/\" title=\"PTO Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Calculator by <a href=\"https://usa-calculators.com/pto-calculator/\">USA Calculators</a></p>"
   },
   {
+    "name": "PTO Hours to Days Calculator",
+    "description": "PTO hours to days for any shift",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/pto-hours-to-days-calculator/",
+    "frame": "https://usa-calculators.com/widget/pto-hours-to-days-calculator/",
+    "height": 1250,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/pto-hours-to-days-calculator/\" title=\"PTO Hours to Days Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Hours to Days Calculator by <a href=\"https://usa-calculators.com/pto-hours-to-days-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "PTO Optimizer",
+    "description": "The best days to take off this year",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/pto-optimizer/",
+    "frame": "https://usa-calculators.com/widget/pto-optimizer/",
+    "height": 2350,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/pto-optimizer/\" title=\"PTO Optimizer\" width=\"100%\" height=\"2350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Optimizer by <a href=\"https://usa-calculators.com/pto-optimizer/\">USA Calculators</a></p>"
+  },
+  {
     "name": "Payroll Calendar",
     "description": "Paydays for weekly, biweekly and semi-monthly pay",
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/payroll-calendar/",
     "frame": "https://usa-calculators.com/widget/payroll-calendar/",
-    "height": 1650,
+    "height": 1700,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/payroll-calendar/\" title=\"Payroll Calendar\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Payroll Calendar by <a href=\"https://usa-calculators.com/payroll-calendar/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/payroll-calendar/\" title=\"Payroll Calendar\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Payroll Calendar by <a href=\"https://usa-calculators.com/payroll-calendar/\">USA Calculators</a></p>"
   },
   {
     "name": "Raise Calculator",
@@ -260,14 +290,24 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/raise-calculator/\" title=\"Raise Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Raise Calculator by <a href=\"https://usa-calculators.com/raise-calculator/\">USA Calculators</a></p>"
   },
   {
+    "name": "Job Offer Comparison Calculator",
+    "description": "Two job offers after tax, by state",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/job-offer-comparison-calculator/",
+    "frame": "https://usa-calculators.com/widget/job-offer-comparison-calculator/",
+    "height": 2350,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/job-offer-comparison-calculator/\" title=\"Job Offer Comparison Calculator\" width=\"100%\" height=\"2350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Job Offer Comparison Calculator by <a href=\"https://usa-calculators.com/job-offer-comparison-calculator/\">USA Calculators</a></p>"
+  },
+  {
     "name": "Car Sales Tax Calculator",
     "description": "Sales tax and fees on a car, by state",
     "topic": "Car and driving",
     "page": "https://usa-calculators.com/car-sales-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/car-sales-tax-calculator/",
-    "height": 1850,
+    "height": 1900,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/car-sales-tax-calculator/\" title=\"Car Sales Tax Calculator\" width=\"100%\" height=\"1850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Sales Tax Calculator by <a href=\"https://usa-calculators.com/car-sales-tax-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-sales-tax-calculator/\" title=\"Car Sales Tax Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Sales Tax Calculator by <a href=\"https://usa-calculators.com/car-sales-tax-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Tax, Title and License Calculator",
@@ -275,9 +315,9 @@
     "topic": "Car and driving",
     "page": "https://usa-calculators.com/tax-title-and-license-calculator/",
     "frame": "https://usa-calculators.com/widget/tax-title-and-license-calculator/",
-    "height": 1600,
+    "height": 1650,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/tax-title-and-license-calculator/\" title=\"Tax, Title and License Calculator\" width=\"100%\" height=\"1600\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax, Title and License Calculator by <a href=\"https://usa-calculators.com/tax-title-and-license-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/tax-title-and-license-calculator/\" title=\"Tax, Title and License Calculator\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax, Title and License Calculator by <a href=\"https://usa-calculators.com/tax-title-and-license-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Car Payment Calculator",
@@ -285,9 +325,9 @@
     "topic": "Car and driving",
     "page": "https://usa-calculators.com/car-payment-calculator/",
     "frame": "https://usa-calculators.com/widget/car-payment-calculator/",
-    "height": 2500,
+    "height": 2850,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/car-payment-calculator/\" title=\"Car Payment Calculator\" width=\"100%\" height=\"2500\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Payment Calculator by <a href=\"https://usa-calculators.com/car-payment-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-payment-calculator/\" title=\"Car Payment Calculator\" width=\"100%\" height=\"2850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Payment Calculator by <a href=\"https://usa-calculators.com/car-payment-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Car Loan Interest Deduction Calculator",

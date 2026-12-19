@@ -24,7 +24,7 @@ Sales tax, title and registration, excise tax, payments and mileage. Copy a bloc
 Sales tax and fees on a car, by state. [Open it](https://usa-calculators.com/car-sales-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/" title="Car Sales Tax Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/" title="Car Sales Tax Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Sales Tax Calculator by <a href="https://usa-calculators.com/car-sales-tax-calculator/">USA Calculators</a></p>
 ```
 
@@ -33,7 +33,7 @@ Sales tax and fees on a car, by state. [Open it](https://usa-calculators.com/car
 Tax, title and registration on a car, by state. [Open it](https://usa-calculators.com/tax-title-and-license-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/tax-title-and-license-calculator/" title="Tax, Title and License Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/tax-title-and-license-calculator/" title="Tax, Title and License Calculator" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Tax, Title and License Calculator by <a href="https://usa-calculators.com/tax-title-and-license-calculator/">USA Calculators</a></p>
 ```
 
@@ -42,7 +42,7 @@ Tax, title and registration on a car, by state. [Open it](https://usa-calculator
 Monthly car payment with tax and fees included. [Open it](https://usa-calculators.com/car-payment-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2500" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Payment Calculator by <a href="https://usa-calculators.com/car-payment-calculator/">USA Calculators</a></p>
 ```
 

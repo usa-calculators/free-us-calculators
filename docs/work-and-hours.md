@@ -1,6 +1,6 @@
 # Work and hours calculators
 
-Hours, time cards, overtime pay, PTO, paydays and raises. Copy a block and paste it into the HTML of your page.
+Hours, time cards, overtime pay, PTO, paydays, raises and job offers. Copy a block and paste it into the HTML of your page.
 
 [Back to the list](../README.md) · [How to add a calculator to your site](how-to-add.md) · [One state only](states.md)
 
@@ -18,8 +18,11 @@ Hours, time cards, overtime pay, PTO, paydays and raises. Copy a block and paste
 - [Minutes to Decimal Hours Converter](#minutes-to-decimal-hours-converter)
 - [Military Time Converter](#military-time-converter)
 - [PTO Calculator](#pto-calculator)
+- [PTO Hours to Days Calculator](#pto-hours-to-days-calculator)
+- [PTO Optimizer](#pto-optimizer)
 - [Payroll Calendar](#payroll-calendar)
 - [Raise Calculator](#raise-calculator)
+- [Job Offer Comparison Calculator](#job-offer-comparison-calculator)
 
 ## Overtime Calculator
 
@@ -102,12 +105,30 @@ Paid time off accrual per pay period. [Open it](https://usa-calculators.com/pto-
 <p>PTO Calculator by <a href="https://usa-calculators.com/pto-calculator/">USA Calculators</a></p>
 ```
 
+## PTO Hours to Days Calculator
+
+PTO hours to days for any shift. [Open it](https://usa-calculators.com/pto-hours-to-days-calculator/)
+
+```html
+<iframe src="https://usa-calculators.com/widget/pto-hours-to-days-calculator/" title="PTO Hours to Days Calculator" width="100%" height="1250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>PTO Hours to Days Calculator by <a href="https://usa-calculators.com/pto-hours-to-days-calculator/">USA Calculators</a></p>
+```
+
+## PTO Optimizer
+
+The best days to take off this year. [Open it](https://usa-calculators.com/pto-optimizer/)
+
+```html
+<iframe src="https://usa-calculators.com/widget/pto-optimizer/" title="PTO Optimizer" width="100%" height="2350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>PTO Optimizer by <a href="https://usa-calculators.com/pto-optimizer/">USA Calculators</a></p>
+```
+
 ## Payroll Calendar
 
 Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calculators.com/payroll-calendar/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar" width="100%" height="1700" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Payroll Calendar by <a href="https://usa-calculators.com/payroll-calendar/">USA Calculators</a></p>
 ```
 
@@ -118,4 +139,13 @@ A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com
 ```html
 <iframe src="https://usa-calculators.com/widget/raise-calculator/" title="Raise Calculator" width="100%" height="1550" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Raise Calculator by <a href="https://usa-calculators.com/raise-calculator/">USA Calculators</a></p>
+```
+
+## Job Offer Comparison Calculator
+
+Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-offer-comparison-calculator/)
+
+```html
+<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>Job Offer Comparison Calculator by <a href="https://usa-calculators.com/job-offer-comparison-calculator/">USA Calculators</a></p>
 ```

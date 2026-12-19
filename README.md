@@ -1,6 +1,6 @@
 # Free US paycheck, tax and work-hours calculators for any website
 
-Copy-paste code for 40 calculators from [USA Calculators](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
+Copy-paste code for 44 calculators from [USA Calculators](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
 
 - Free for blogs, newsrooms, schools, HR pages and company sites. No sign-up and no API key.
 - Always the current rules. When a tax rate or a minimum wage changes, the calculator on your page changes too. You don't update anything.
@@ -69,6 +69,7 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [DoorDash Tax Calculator](docs/paycheck-and-tax.md#doordash-tax-calculator) | DoorDash Dasher taxes: miles, tips and quarterly payments |
 | [Quarterly Estimated Tax Calculator](docs/paycheck-and-tax.md#quarterly-estimated-tax-calculator) | Estimated tax payments and due dates |
 | [Underpayment Penalty Calculator](docs/paycheck-and-tax.md#underpayment-penalty-calculator) | IRS penalty for late or missed quarterly payments |
+| [Tax Refund Calculator](docs/paycheck-and-tax.md#tax-refund-calculator) | Your refund or what you owe at filing |
 
 ### Work and hours calculators
 
@@ -85,8 +86,11 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [Minutes to Decimal Hours Converter](docs/work-and-hours.md#minutes-to-decimal-hours-converter) | Minutes to decimal hours for payroll |
 | [Military Time Converter](docs/work-and-hours.md#military-time-converter) | 24-hour time to 12-hour AM/PM and back |
 | [PTO Calculator](docs/work-and-hours.md#pto-calculator) | Paid time off accrual per pay period |
+| [PTO Hours to Days Calculator](docs/work-and-hours.md#pto-hours-to-days-calculator) | PTO hours to days for any shift |
+| [PTO Optimizer](docs/work-and-hours.md#pto-optimizer) | The best days to take off this year |
 | [Payroll Calendar](docs/work-and-hours.md#payroll-calendar) | Paydays for weekly, biweekly and semi-monthly pay |
 | [Raise Calculator](docs/work-and-hours.md#raise-calculator) | A raise in dollars, percent and take-home |
+| [Job Offer Comparison Calculator](docs/work-and-hours.md#job-offer-comparison-calculator) | Two job offers after tax, by state |
 
 ### Car and driving calculators
 

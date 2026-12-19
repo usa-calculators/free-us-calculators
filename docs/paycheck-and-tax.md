@@ -24,6 +24,7 @@ Take-home pay, withholding, bonuses, tips, overtime and self-employment tax. Cop
 - [DoorDash Tax Calculator](#doordash-tax-calculator)
 - [Quarterly Estimated Tax Calculator](#quarterly-estimated-tax-calculator)
 - [Underpayment Penalty Calculator](#underpayment-penalty-calculator)
+- [Tax Refund Calculator](#tax-refund-calculator)
 
 ## Paycheck Calculator
 
@@ -158,4 +159,13 @@ IRS penalty for late or missed quarterly payments. [Open it](https://usa-calcula
 ```html
 <iframe src="https://usa-calculators.com/widget/underpayment-penalty-calculator/" title="Underpayment Penalty Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Underpayment Penalty Calculator by <a href="https://usa-calculators.com/underpayment-penalty-calculator/">USA Calculators</a></p>
+```
+
+## Tax Refund Calculator
+
+Your refund or what you owe at filing. [Open it](https://usa-calculators.com/tax-refund-calculator/)
+
+```html
+<iframe src="https://usa-calculators.com/widget/tax-refund-calculator/" title="Tax Refund Calculator" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<p>Tax Refund Calculator by <a href="https://usa-calculators.com/tax-refund-calculator/">USA Calculators</a></p>
 ```
