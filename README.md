@@ -1,6 +1,6 @@
 # Free US paycheck, tax and work-hours calculators for any website
 
-Copy-paste code for 44 calculators from [USA Calculators](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
+Copy-paste code for 44 calculators from [usa-calculators.com](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
 
 - Free for blogs, newsrooms, schools, HR pages and company sites. No sign-up and no API key.
 - Always the current rules. When a tax rate or a minimum wage changes, the calculator on your page changes too. You don't update anything.
