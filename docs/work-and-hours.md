@@ -29,7 +29,7 @@ Hours, time cards, overtime pay, PTO, paydays, raises and job offers. Copy a blo
 Overtime pay with federal and state rules. [Open it](https://usa-calculators.com/overtime-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/overtime-calculator/" title="Overtime Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/overtime-calculator/" title="Overtime Calculator" width="100%" height="1500" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Overtime Calculator by <a href="https://usa-calculators.com/overtime-calculator/">USA Calculators</a></p>
 ```
 
@@ -137,7 +137,7 @@ Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calcula
 A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com/raise-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/raise-calculator/" title="Raise Calculator" width="100%" height="1550" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/raise-calculator/" title="Raise Calculator" width="100%" height="1250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Raise Calculator by <a href="https://usa-calculators.com/raise-calculator/">USA Calculators</a></p>
 ```
 
@@ -146,6 +146,6 @@ A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com
 Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-offer-comparison-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Job Offer Comparison Calculator by <a href="https://usa-calculators.com/job-offer-comparison-calculator/">USA Calculators</a></p>
 ```

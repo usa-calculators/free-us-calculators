@@ -15,9 +15,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/income-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/income-tax-calculator/",
-    "height": 2050,
+    "height": 2000,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/income-tax-calculator/\" title=\"Income Tax Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Income Tax Calculator by <a href=\"https://usa-calculators.com/income-tax-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/income-tax-calculator/\" title=\"Income Tax Calculator\" width=\"100%\" height=\"2000\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Income Tax Calculator by <a href=\"https://usa-calculators.com/income-tax-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Bonus Tax Calculator",
@@ -45,9 +45,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/w4-calculator/",
     "frame": "https://usa-calculators.com/widget/w4-calculator/",
-    "height": 1850,
+    "height": 1750,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/w4-calculator/\" title=\"W-4 Withholding Calculator\" width=\"100%\" height=\"1850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>W-4 Withholding Calculator by <a href=\"https://usa-calculators.com/w4-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/w4-calculator/\" title=\"W-4 Withholding Calculator\" width=\"100%\" height=\"1750\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>W-4 Withholding Calculator by <a href=\"https://usa-calculators.com/w4-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Gross-Up Calculator",
@@ -55,9 +55,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/gross-up-calculator/",
     "frame": "https://usa-calculators.com/widget/gross-up-calculator/",
-    "height": 1250,
+    "height": 1050,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/gross-up-calculator/\" title=\"Gross-Up Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Gross-Up Calculator by <a href=\"https://usa-calculators.com/gross-up-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/gross-up-calculator/\" title=\"Gross-Up Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Gross-Up Calculator by <a href=\"https://usa-calculators.com/gross-up-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Severance Pay Tax Calculator",
@@ -85,9 +85,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/no-tax-on-overtime-calculator/",
     "frame": "https://usa-calculators.com/widget/no-tax-on-overtime-calculator/",
-    "height": 1400,
+    "height": 1050,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-overtime-calculator/\" title=\"No Tax on Overtime Calculator\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Overtime Calculator by <a href=\"https://usa-calculators.com/no-tax-on-overtime-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-overtime-calculator/\" title=\"No Tax on Overtime Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Overtime Calculator by <a href=\"https://usa-calculators.com/no-tax-on-overtime-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "No Tax on Tips Calculator",
@@ -95,9 +95,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/no-tax-on-tips-calculator/",
     "frame": "https://usa-calculators.com/widget/no-tax-on-tips-calculator/",
-    "height": 1350,
+    "height": 1050,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-tips-calculator/\" title=\"No Tax on Tips Calculator\" width=\"100%\" height=\"1350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Tips Calculator by <a href=\"https://usa-calculators.com/no-tax-on-tips-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-tips-calculator/\" title=\"No Tax on Tips Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Tips Calculator by <a href=\"https://usa-calculators.com/no-tax-on-tips-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "1099 Tax Calculator",
@@ -105,9 +105,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/1099-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/1099-tax-calculator/",
-    "height": 1950,
+    "height": 1550,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/1099-tax-calculator/\" title=\"1099 Tax Calculator\" width=\"100%\" height=\"1950\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>1099 Tax Calculator by <a href=\"https://usa-calculators.com/1099-tax-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/1099-tax-calculator/\" title=\"1099 Tax Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>1099 Tax Calculator by <a href=\"https://usa-calculators.com/1099-tax-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Uber Driver Tax Calculator",
@@ -115,9 +115,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/uber-driver-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/uber-driver-tax-calculator/",
-    "height": 2050,
+    "height": 1450,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/uber-driver-tax-calculator/\" title=\"Uber Driver Tax Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Uber Driver Tax Calculator by <a href=\"https://usa-calculators.com/uber-driver-tax-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/uber-driver-tax-calculator/\" title=\"Uber Driver Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Uber Driver Tax Calculator by <a href=\"https://usa-calculators.com/uber-driver-tax-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "DoorDash Tax Calculator",
@@ -125,9 +125,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/doordash-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/doordash-tax-calculator/",
-    "height": 2050,
+    "height": 1450,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/doordash-tax-calculator/\" title=\"DoorDash Tax Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>DoorDash Tax Calculator by <a href=\"https://usa-calculators.com/doordash-tax-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/doordash-tax-calculator/\" title=\"DoorDash Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>DoorDash Tax Calculator by <a href=\"https://usa-calculators.com/doordash-tax-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Quarterly Estimated Tax Calculator",
@@ -135,9 +135,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/quarterly-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/quarterly-tax-calculator/",
-    "height": 1550,
+    "height": 1250,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/quarterly-tax-calculator/\" title=\"Quarterly Estimated Tax Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Quarterly Estimated Tax Calculator by <a href=\"https://usa-calculators.com/quarterly-tax-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/quarterly-tax-calculator/\" title=\"Quarterly Estimated Tax Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Quarterly Estimated Tax Calculator by <a href=\"https://usa-calculators.com/quarterly-tax-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Underpayment Penalty Calculator",
@@ -145,9 +145,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/underpayment-penalty-calculator/",
     "frame": "https://usa-calculators.com/widget/underpayment-penalty-calculator/",
-    "height": 1850,
+    "height": 1800,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/underpayment-penalty-calculator/\" title=\"Underpayment Penalty Calculator\" width=\"100%\" height=\"1850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Underpayment Penalty Calculator by <a href=\"https://usa-calculators.com/underpayment-penalty-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/underpayment-penalty-calculator/\" title=\"Underpayment Penalty Calculator\" width=\"100%\" height=\"1800\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Underpayment Penalty Calculator by <a href=\"https://usa-calculators.com/underpayment-penalty-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Tax Refund Calculator",
@@ -165,9 +165,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/overtime-calculator/",
     "frame": "https://usa-calculators.com/widget/overtime-calculator/",
-    "height": 1600,
+    "height": 1500,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/\" title=\"Overtime Calculator\" width=\"100%\" height=\"1600\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Overtime Calculator by <a href=\"https://usa-calculators.com/overtime-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/\" title=\"Overtime Calculator\" width=\"100%\" height=\"1500\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Overtime Calculator by <a href=\"https://usa-calculators.com/overtime-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Minimum Wage by State",
@@ -285,9 +285,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/raise-calculator/",
     "frame": "https://usa-calculators.com/widget/raise-calculator/",
-    "height": 1550,
+    "height": 1250,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/raise-calculator/\" title=\"Raise Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Raise Calculator by <a href=\"https://usa-calculators.com/raise-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/raise-calculator/\" title=\"Raise Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Raise Calculator by <a href=\"https://usa-calculators.com/raise-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Job Offer Comparison Calculator",
@@ -295,9 +295,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/job-offer-comparison-calculator/",
     "frame": "https://usa-calculators.com/widget/job-offer-comparison-calculator/",
-    "height": 2350,
+    "height": 2450,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/job-offer-comparison-calculator/\" title=\"Job Offer Comparison Calculator\" width=\"100%\" height=\"2350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Job Offer Comparison Calculator by <a href=\"https://usa-calculators.com/job-offer-comparison-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/job-offer-comparison-calculator/\" title=\"Job Offer Comparison Calculator\" width=\"100%\" height=\"2450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Job Offer Comparison Calculator by <a href=\"https://usa-calculators.com/job-offer-comparison-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Car Sales Tax Calculator",
@@ -325,9 +325,9 @@
     "topic": "Car and driving",
     "page": "https://usa-calculators.com/car-payment-calculator/",
     "frame": "https://usa-calculators.com/widget/car-payment-calculator/",
-    "height": 2850,
+    "height": 2400,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/car-payment-calculator/\" title=\"Car Payment Calculator\" width=\"100%\" height=\"2850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Payment Calculator by <a href=\"https://usa-calculators.com/car-payment-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-payment-calculator/\" title=\"Car Payment Calculator\" width=\"100%\" height=\"2400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Payment Calculator by <a href=\"https://usa-calculators.com/car-payment-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Car Loan Interest Deduction Calculator",
@@ -335,9 +335,9 @@
     "topic": "Car and driving",
     "page": "https://usa-calculators.com/car-loan-interest-deduction-calculator/",
     "frame": "https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/",
-    "height": 2100,
+    "height": 1450,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/\" title=\"Car Loan Interest Deduction Calculator\" width=\"100%\" height=\"2100\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Loan Interest Deduction Calculator by <a href=\"https://usa-calculators.com/car-loan-interest-deduction-calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/\" title=\"Car Loan Interest Deduction Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Loan Interest Deduction Calculator by <a href=\"https://usa-calculators.com/car-loan-interest-deduction-calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Mileage Reimbursement Calculator",
@@ -395,9 +395,9 @@
     "topic": "Trump Account",
     "page": "https://usa-calculators.com/trump-account/calculator/",
     "frame": "https://usa-calculators.com/widget/trump-account/calculator/",
-    "height": 2750,
+    "height": 2700,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/calculator/\" title=\"Trump Account Calculator\" width=\"100%\" height=\"2750\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Calculator by <a href=\"https://usa-calculators.com/trump-account/calculator/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/calculator/\" title=\"Trump Account Calculator\" width=\"100%\" height=\"2700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Calculator by <a href=\"https://usa-calculators.com/trump-account/calculator/\">USA Calculators</a></p>"
   },
   {
     "name": "Trump Account Gift Finder",
@@ -425,9 +425,9 @@
     "topic": "Trump Account",
     "page": "https://usa-calculators.com/trump-account/vs-529/",
     "frame": "https://usa-calculators.com/widget/trump-account/vs-529/",
-    "height": 2050,
+    "height": 2000,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/vs-529/\" title=\"Trump Account vs 529 Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account vs 529 Calculator by <a href=\"https://usa-calculators.com/trump-account/vs-529/\">USA Calculators</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/vs-529/\" title=\"Trump Account vs 529 Calculator\" width=\"100%\" height=\"2000\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account vs 529 Calculator by <a href=\"https://usa-calculators.com/trump-account/vs-529/\">USA Calculators</a></p>"
   },
   {
     "name": "Trump Account at 18 Calculator",
