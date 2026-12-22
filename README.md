@@ -1,6 +1,6 @@
 # Free US paycheck, tax and work-hours calculators for any website
 
-Copy-paste code for 44 calculators from [usa-calculators.com](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
+Copy-paste code for 46 calculators from [usa-calculators.com](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
 
 - Free for blogs, newsrooms, schools, HR pages and company sites. No sign-up and no API key.
 - Always the current rules. When a tax rate or a minimum wage changes, the calculator on your page changes too. You don't update anything.
@@ -115,7 +115,9 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | Calculator | What it shows |
 |---|---|
 | [Trump Account Calculator](docs/trump-accounts.md#trump-account-calculator) | A child's Trump Account at 18 and later |
-| [Trump Account Gift Finder](docs/trump-accounts.md#trump-account-gift-finder) | Which gifts a child can get, by birth year and state |
+| [Dell $250 ZIP Code Check](docs/trump-accounts.md#dell-250-zip-code-check) | Whether a ZIP code qualifies for the Dell $250 and the Shotwell SpaceX share |
+| [Trump Account Employer Finder](docs/trump-accounts.md#trump-account-employer-finder) | Search of employers that add money to Trump Accounts |
+| [Trump Account Gift Finder](docs/trump-accounts.md#trump-account-gift-finder) | Which gifts a child can get, by birth year, state and ZIP code |
 | [SpaceX Shares Calculator](docs/trump-accounts.md#spacex-shares-calculator) | What gifted SpaceX shares could be worth at 18 |
 | [Trump Account vs 529 Calculator](docs/trump-accounts.md#trump-account-vs-529-calculator) | Trump Account, 529, Roth IRA and UTMA side by side |
 | [Trump Account at 18 Calculator](docs/trump-accounts.md#trump-account-at-18-calculator) | What is left after tax when the money comes out |

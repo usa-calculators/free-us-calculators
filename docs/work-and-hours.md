@@ -56,7 +56,7 @@ Weekly hours with lunch breaks and overtime. [Open it](https://usa-calculators.c
 Hours and minutes between two times. [Open it](https://usa-calculators.com/hours-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/hours-calculator/" title="Hours Calculator" width="100%" height="1200" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/hours-calculator/" title="Hours Calculator" width="100%" height="1250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Hours Calculator by <a href="https://usa-calculators.com/hours-calculator/">USA Calculators</a></p>
 ```
 
@@ -119,7 +119,7 @@ PTO hours to days for any shift. [Open it](https://usa-calculators.com/pto-hours
 The best days to take off this year. [Open it](https://usa-calculators.com/pto-optimizer/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-optimizer/" title="PTO Optimizer" width="100%" height="2350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/pto-optimizer/" title="PTO Optimizer" width="100%" height="2250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>PTO Optimizer by <a href="https://usa-calculators.com/pto-optimizer/">USA Calculators</a></p>
 ```
 
@@ -146,6 +146,6 @@ A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com
 Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-offer-comparison-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Job Offer Comparison Calculator by <a href="https://usa-calculators.com/job-offer-comparison-calculator/">USA Calculators</a></p>
 ```

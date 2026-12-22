@@ -40,7 +40,7 @@ Take-home pay after federal, FICA and state taxes. [Open it](https://usa-calcula
 Federal and state income tax for the year. [Open it](https://usa-calculators.com/income-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/income-tax-calculator/" title="Income Tax Calculator" width="100%" height="2000" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/income-tax-calculator/" title="Income Tax Calculator" width="100%" height="1700" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Income Tax Calculator by <a href="https://usa-calculators.com/income-tax-calculator/">USA Calculators</a></p>
 ```
 
@@ -49,7 +49,7 @@ Federal and state income tax for the year. [Open it](https://usa-calculators.com
 How much of a bonus is withheld, by state. [Open it](https://usa-calculators.com/bonus-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/bonus-tax-calculator/" title="Bonus Tax Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/bonus-tax-calculator/" title="Bonus Tax Calculator" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Bonus Tax Calculator by <a href="https://usa-calculators.com/bonus-tax-calculator/">USA Calculators</a></p>
 ```
 
@@ -85,7 +85,7 @@ Gross pay needed for a target net amount. [Open it](https://usa-calculators.com/
 Tax withheld from severance pay, by state. [Open it](https://usa-calculators.com/severance-pay-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/severance-pay-tax-calculator/" title="Severance Pay Tax Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/severance-pay-tax-calculator/" title="Severance Pay Tax Calculator" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Severance Pay Tax Calculator by <a href="https://usa-calculators.com/severance-pay-tax-calculator/">USA Calculators</a></p>
 ```
 
@@ -94,7 +94,7 @@ Tax withheld from severance pay, by state. [Open it](https://usa-calculators.com
 Unused vacation payout after tax, with state payout rules. [Open it](https://usa-calculators.com/pto-payout-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-payout-calculator/" title="PTO Payout Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/pto-payout-calculator/" title="PTO Payout Calculator" width="100%" height="1700" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>PTO Payout Calculator by <a href="https://usa-calculators.com/pto-payout-calculator/">USA Calculators</a></p>
 ```
 
