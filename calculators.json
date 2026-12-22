@@ -1,462 +1,462 @@
 [
- {
-  "name": "Paycheck Calculator",
-  "description": "Take-home pay after federal, FICA and state taxes",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/paycheck-calculator/",
-  "frame": "https://usa-calculators.com/widget/paycheck-calculator/",
-  "height": 1900,
-  "state_versions": true,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/paycheck-calculator/\" title=\"Paycheck Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Paycheck Calculator by <a href=\"https://usa-calculators.com/paycheck-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Income Tax Calculator",
-  "description": "Federal and state income tax for the year",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/income-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/income-tax-calculator/",
-  "height": 1700,
-  "state_versions": true,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/income-tax-calculator/\" title=\"Income Tax Calculator\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Income Tax Calculator by <a href=\"https://usa-calculators.com/income-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Bonus Tax Calculator",
-  "description": "How much of a bonus is withheld, by state",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/bonus-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/bonus-tax-calculator/",
-  "height": 1650,
-  "state_versions": true,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/bonus-tax-calculator/\" title=\"Bonus Tax Calculator\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Bonus Tax Calculator by <a href=\"https://usa-calculators.com/bonus-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Paycheck Change Calculator",
-  "description": "How a paycheck changes from this year to the next, by state",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/guides/paycheck-changes/",
-  "frame": "https://usa-calculators.com/widget/guides/paycheck-changes/",
-  "height": 1050,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/guides/paycheck-changes/\" title=\"Paycheck Change Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Paycheck Change Calculator by <a href=\"https://usa-calculators.com/guides/paycheck-changes/\">USA Calculators</a></p>"
- },
- {
-  "name": "W-4 Withholding Calculator",
-  "description": "Fill out Form W-4 so withholding matches your tax",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/w4-calculator/",
-  "frame": "https://usa-calculators.com/widget/w4-calculator/",
-  "height": 1750,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/w4-calculator/\" title=\"W-4 Withholding Calculator\" width=\"100%\" height=\"1750\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>W-4 Withholding Calculator by <a href=\"https://usa-calculators.com/w4-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Gross-Up Calculator",
-  "description": "Gross pay needed for a target net amount",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/gross-up-calculator/",
-  "frame": "https://usa-calculators.com/widget/gross-up-calculator/",
-  "height": 1050,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/gross-up-calculator/\" title=\"Gross-Up Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Gross-Up Calculator by <a href=\"https://usa-calculators.com/gross-up-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Severance Pay Tax Calculator",
-  "description": "Tax withheld from severance pay, by state",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/severance-pay-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/severance-pay-tax-calculator/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/severance-pay-tax-calculator/\" title=\"Severance Pay Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Severance Pay Tax Calculator by <a href=\"https://usa-calculators.com/severance-pay-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "PTO Payout Calculator",
-  "description": "Unused vacation payout after tax, with state payout rules",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/pto-payout-calculator/",
-  "frame": "https://usa-calculators.com/widget/pto-payout-calculator/",
-  "height": 1700,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/pto-payout-calculator/\" title=\"PTO Payout Calculator\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Payout Calculator by <a href=\"https://usa-calculators.com/pto-payout-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "No Tax on Overtime Calculator",
-  "description": "The federal overtime deduction, 2025–2028",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/no-tax-on-overtime-calculator/",
-  "frame": "https://usa-calculators.com/widget/no-tax-on-overtime-calculator/",
-  "height": 1050,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-overtime-calculator/\" title=\"No Tax on Overtime Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Overtime Calculator by <a href=\"https://usa-calculators.com/no-tax-on-overtime-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "No Tax on Tips Calculator",
-  "description": "The federal tips deduction, 2025–2028",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/no-tax-on-tips-calculator/",
-  "frame": "https://usa-calculators.com/widget/no-tax-on-tips-calculator/",
-  "height": 1050,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-tips-calculator/\" title=\"No Tax on Tips Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Tips Calculator by <a href=\"https://usa-calculators.com/no-tax-on-tips-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "1099 Tax Calculator",
-  "description": "Self-employment tax and what to set aside",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/1099-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/1099-tax-calculator/",
-  "height": 1550,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/1099-tax-calculator/\" title=\"1099 Tax Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>1099 Tax Calculator by <a href=\"https://usa-calculators.com/1099-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Uber Driver Tax Calculator",
-  "description": "Rideshare and delivery driver taxes with the mileage deduction",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/uber-driver-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/uber-driver-tax-calculator/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/uber-driver-tax-calculator/\" title=\"Uber Driver Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Uber Driver Tax Calculator by <a href=\"https://usa-calculators.com/uber-driver-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "DoorDash Tax Calculator",
-  "description": "DoorDash Dasher taxes: miles, tips and quarterly payments",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/doordash-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/doordash-tax-calculator/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/doordash-tax-calculator/\" title=\"DoorDash Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>DoorDash Tax Calculator by <a href=\"https://usa-calculators.com/doordash-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Quarterly Estimated Tax Calculator",
-  "description": "Estimated tax payments and due dates",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/quarterly-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/quarterly-tax-calculator/",
-  "height": 1250,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/quarterly-tax-calculator/\" title=\"Quarterly Estimated Tax Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Quarterly Estimated Tax Calculator by <a href=\"https://usa-calculators.com/quarterly-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Underpayment Penalty Calculator",
-  "description": "IRS penalty for late or missed quarterly payments",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/underpayment-penalty-calculator/",
-  "frame": "https://usa-calculators.com/widget/underpayment-penalty-calculator/",
-  "height": 1800,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/underpayment-penalty-calculator/\" title=\"Underpayment Penalty Calculator\" width=\"100%\" height=\"1800\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Underpayment Penalty Calculator by <a href=\"https://usa-calculators.com/underpayment-penalty-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Tax Refund Calculator",
-  "description": "Your refund or what you owe at filing",
-  "topic": "Paycheck and tax",
-  "page": "https://usa-calculators.com/tax-refund-calculator/",
-  "frame": "https://usa-calculators.com/widget/tax-refund-calculator/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/tax-refund-calculator/\" title=\"Tax Refund Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax Refund Calculator by <a href=\"https://usa-calculators.com/tax-refund-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Overtime Calculator",
-  "description": "Overtime pay with federal and state rules",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/overtime-calculator/",
-  "frame": "https://usa-calculators.com/widget/overtime-calculator/",
-  "height": 1500,
-  "state_versions": true,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/\" title=\"Overtime Calculator\" width=\"100%\" height=\"1500\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Overtime Calculator by <a href=\"https://usa-calculators.com/overtime-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Minimum Wage by State",
-  "description": "Current minimum wage in every state and the next increase",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/minimum-wage/",
-  "frame": "https://usa-calculators.com/widget/minimum-wage/",
-  "height": 1400,
-  "state_versions": true,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/minimum-wage/\" title=\"Minimum Wage by State\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Minimum Wage by State by <a href=\"https://usa-calculators.com/minimum-wage/\">USA Calculators</a></p>"
- },
- {
-  "name": "Time Card Calculator",
-  "description": "Weekly hours with lunch breaks and overtime",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/time-card-calculator/",
-  "frame": "https://usa-calculators.com/widget/time-card-calculator/",
-  "height": 2050,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/time-card-calculator/\" title=\"Time Card Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Time Card Calculator by <a href=\"https://usa-calculators.com/time-card-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Hours Calculator",
-  "description": "Hours and minutes between two times",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/hours-calculator/",
-  "frame": "https://usa-calculators.com/widget/hours-calculator/",
-  "height": 1250,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/hours-calculator/\" title=\"Hours Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Hours Calculator by <a href=\"https://usa-calculators.com/hours-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Hourly to Salary Calculator",
-  "description": "Hourly wage to yearly, monthly and weekly pay",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/hourly-to-salary-calculator/",
-  "frame": "https://usa-calculators.com/widget/hourly-to-salary-calculator/",
-  "height": 1550,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/hourly-to-salary-calculator/\" title=\"Hourly to Salary Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Hourly to Salary Calculator by <a href=\"https://usa-calculators.com/hourly-to-salary-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Time and a Half Calculator",
-  "description": "1.5× pay rate and overtime earnings",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/time-and-a-half-calculator/",
-  "frame": "https://usa-calculators.com/widget/time-and-a-half-calculator/",
-  "height": 1200,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/time-and-a-half-calculator/\" title=\"Time and a Half Calculator\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Time and a Half Calculator by <a href=\"https://usa-calculators.com/time-and-a-half-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Minutes to Decimal Hours Converter",
-  "description": "Minutes to decimal hours for payroll",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/minutes-to-decimal/",
-  "frame": "https://usa-calculators.com/widget/minutes-to-decimal/",
-  "height": 2450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/minutes-to-decimal/\" title=\"Minutes to Decimal Hours Converter\" width=\"100%\" height=\"2450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Minutes to Decimal Hours Converter by <a href=\"https://usa-calculators.com/minutes-to-decimal/\">USA Calculators</a></p>"
- },
- {
-  "name": "Military Time Converter",
-  "description": "24-hour time to 12-hour AM/PM and back",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/military-time/",
-  "frame": "https://usa-calculators.com/widget/military-time/",
-  "height": 1200,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/military-time/\" title=\"Military Time Converter\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Military Time Converter by <a href=\"https://usa-calculators.com/military-time/\">USA Calculators</a></p>"
- },
- {
-  "name": "PTO Calculator",
-  "description": "Paid time off accrual per pay period",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/pto-calculator/",
-  "frame": "https://usa-calculators.com/widget/pto-calculator/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/pto-calculator/\" title=\"PTO Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Calculator by <a href=\"https://usa-calculators.com/pto-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "PTO Hours to Days Calculator",
-  "description": "PTO hours to days for any shift",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/pto-hours-to-days-calculator/",
-  "frame": "https://usa-calculators.com/widget/pto-hours-to-days-calculator/",
-  "height": 1250,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/pto-hours-to-days-calculator/\" title=\"PTO Hours to Days Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Hours to Days Calculator by <a href=\"https://usa-calculators.com/pto-hours-to-days-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "PTO Optimizer",
-  "description": "The best days to take off this year",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/pto-optimizer/",
-  "frame": "https://usa-calculators.com/widget/pto-optimizer/",
-  "height": 2250,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/pto-optimizer/\" title=\"PTO Optimizer\" width=\"100%\" height=\"2250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Optimizer by <a href=\"https://usa-calculators.com/pto-optimizer/\">USA Calculators</a></p>"
- },
- {
-  "name": "Payroll Calendar",
-  "description": "Paydays for weekly, biweekly and semi-monthly pay",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/payroll-calendar/",
-  "frame": "https://usa-calculators.com/widget/payroll-calendar/",
-  "height": 1700,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/payroll-calendar/\" title=\"Payroll Calendar\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Payroll Calendar by <a href=\"https://usa-calculators.com/payroll-calendar/\">USA Calculators</a></p>"
- },
- {
-  "name": "Raise Calculator",
-  "description": "A raise in dollars, percent and take-home",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/raise-calculator/",
-  "frame": "https://usa-calculators.com/widget/raise-calculator/",
-  "height": 1250,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/raise-calculator/\" title=\"Raise Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Raise Calculator by <a href=\"https://usa-calculators.com/raise-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Job Offer Comparison Calculator",
-  "description": "Two job offers after tax, by state",
-  "topic": "Work and hours",
-  "page": "https://usa-calculators.com/job-offer-comparison-calculator/",
-  "frame": "https://usa-calculators.com/widget/job-offer-comparison-calculator/",
-  "height": 2150,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/job-offer-comparison-calculator/\" title=\"Job Offer Comparison Calculator\" width=\"100%\" height=\"2150\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Job Offer Comparison Calculator by <a href=\"https://usa-calculators.com/job-offer-comparison-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Car Sales Tax Calculator",
-  "description": "Sales tax and fees on a car, by state",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/car-sales-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/car-sales-tax-calculator/",
-  "height": 1900,
-  "state_versions": true,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/car-sales-tax-calculator/\" title=\"Car Sales Tax Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Sales Tax Calculator by <a href=\"https://usa-calculators.com/car-sales-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Tax, Title and License Calculator",
-  "description": "Tax, title and registration on a car, by state",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/tax-title-and-license-calculator/",
-  "frame": "https://usa-calculators.com/widget/tax-title-and-license-calculator/",
-  "height": 1650,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/tax-title-and-license-calculator/\" title=\"Tax, Title and License Calculator\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax, Title and License Calculator by <a href=\"https://usa-calculators.com/tax-title-and-license-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Car Payment Calculator",
-  "description": "Monthly car payment with tax and fees included",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/car-payment-calculator/",
-  "frame": "https://usa-calculators.com/widget/car-payment-calculator/",
-  "height": 2450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/car-payment-calculator/\" title=\"Car Payment Calculator\" width=\"100%\" height=\"2450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Payment Calculator by <a href=\"https://usa-calculators.com/car-payment-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Car Loan Interest Deduction Calculator",
-  "description": "The federal car loan interest deduction, 2025–2028",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/car-loan-interest-deduction-calculator/",
-  "frame": "https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/\" title=\"Car Loan Interest Deduction Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Loan Interest Deduction Calculator by <a href=\"https://usa-calculators.com/car-loan-interest-deduction-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Mileage Reimbursement Calculator",
-  "description": "IRS standard mileage rates for business, medical and charity",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/mileage-reimbursement-calculator/",
-  "frame": "https://usa-calculators.com/widget/mileage-reimbursement-calculator/",
-  "height": 1400,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/mileage-reimbursement-calculator/\" title=\"Mileage Reimbursement Calculator\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Mileage Reimbursement Calculator by <a href=\"https://usa-calculators.com/mileage-reimbursement-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Gas Cost Calculator",
-  "description": "Fuel cost of a trip and cost per mile",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/gas-cost-calculator/",
-  "frame": "https://usa-calculators.com/widget/gas-cost-calculator/",
-  "height": 1350,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/gas-cost-calculator/\" title=\"Gas Cost Calculator\" width=\"100%\" height=\"1350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Gas Cost Calculator by <a href=\"https://usa-calculators.com/gas-cost-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Massachusetts Car Excise Tax Calculator",
-  "description": "Massachusetts motor vehicle excise bill",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/massachusetts-car-excise-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/",
-  "height": 1900,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/\" title=\"Massachusetts Car Excise Tax Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Massachusetts Car Excise Tax Calculator by <a href=\"https://usa-calculators.com/massachusetts-car-excise-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Maine Car Excise Tax Calculator",
-  "description": "Maine motor vehicle excise tax by year",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/maine-car-excise-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/maine-car-excise-tax-calculator/",
-  "height": 1550,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/maine-car-excise-tax-calculator/\" title=\"Maine Car Excise Tax Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Maine Car Excise Tax Calculator by <a href=\"https://usa-calculators.com/maine-car-excise-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Connecticut Car Tax Calculator",
-  "description": "Connecticut car property tax by town",
-  "topic": "Car and driving",
-  "page": "https://usa-calculators.com/connecticut-car-tax-calculator/",
-  "frame": "https://usa-calculators.com/widget/connecticut-car-tax-calculator/",
-  "height": 2050,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/connecticut-car-tax-calculator/\" title=\"Connecticut Car Tax Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Connecticut Car Tax Calculator by <a href=\"https://usa-calculators.com/connecticut-car-tax-calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Trump Account Calculator",
-  "description": "A child's Trump Account at 18 and later",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/calculator/",
-  "frame": "https://usa-calculators.com/widget/trump-account/calculator/",
-  "height": 2700,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/calculator/\" title=\"Trump Account Calculator\" width=\"100%\" height=\"2350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Calculator by <a href=\"https://usa-calculators.com/trump-account/calculator/\">USA Calculators</a></p>"
- },
- {
-  "name": "Dell $250 ZIP Code Check",
-  "description": "Whether a ZIP code qualifies for the Dell $250 and the Shotwell SpaceX share",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/dell-250/",
-  "frame": "https://usa-calculators.com/widget/trump-account/dell-250/",
-  "height": 700,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/dell-250/\" title=\"Dell $250 ZIP Code Check\" width=\"100%\" height=\"700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Dell $250 ZIP Code Check by <a href=\"https://usa-calculators.com/trump-account/dell-250/\">USA Calculators</a></p>"
- },
- {
-  "name": "Trump Account Employer Finder",
-  "description": "Search of employers that add money to Trump Accounts",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/employers/",
-  "frame": "https://usa-calculators.com/widget/trump-account/employers/",
-  "height": 1450,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/employers/\" title=\"Trump Account Employer Finder\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Employer Finder by <a href=\"https://usa-calculators.com/trump-account/employers/\">USA Calculators</a></p>"
- },
- {
-  "name": "Trump Account Gift Finder",
-  "description": "Which gifts a child can get, by birth year, state and ZIP code",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/gifts/",
-  "frame": "https://usa-calculators.com/widget/trump-account/gifts/",
-  "height": 1750,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/gifts/\" title=\"Trump Account Gift Finder\" width=\"100%\" height=\"1850\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Gift Finder by <a href=\"https://usa-calculators.com/trump-account/gifts/\">USA Calculators</a></p>"
- },
- {
-  "name": "SpaceX Shares Calculator",
-  "description": "What gifted SpaceX shares could be worth at 18",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/spacex-shares/",
-  "frame": "https://usa-calculators.com/widget/trump-account/spacex-shares/",
-  "height": 1900,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/spacex-shares/\" title=\"SpaceX Shares Calculator\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>SpaceX Shares Calculator by <a href=\"https://usa-calculators.com/trump-account/spacex-shares/\">USA Calculators</a></p>"
- },
- {
-  "name": "Trump Account vs 529 Calculator",
-  "description": "Trump Account, 529, Roth IRA and UTMA side by side",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/vs-529/",
-  "frame": "https://usa-calculators.com/widget/trump-account/vs-529/",
-  "height": 1900,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/vs-529/\" title=\"Trump Account vs 529 Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account vs 529 Calculator by <a href=\"https://usa-calculators.com/trump-account/vs-529/\">USA Calculators</a></p>"
- },
- {
-  "name": "Trump Account at 18 Calculator",
-  "description": "What is left after tax when the money comes out",
-  "topic": "Trump Account",
-  "page": "https://usa-calculators.com/trump-account/at-18/",
-  "frame": "https://usa-calculators.com/widget/trump-account/at-18/",
-  "height": 1300,
-  "state_versions": false,
-  "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/at-18/\" title=\"Trump Account at 18 Calculator\" width=\"100%\" height=\"1300\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account at 18 Calculator by <a href=\"https://usa-calculators.com/trump-account/at-18/\">USA Calculators</a></p>"
- }
+  {
+    "name": "Paycheck Calculator",
+    "description": "Take-home pay after federal, FICA and state taxes",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/paycheck-calculator/",
+    "frame": "https://usa-calculators.com/widget/paycheck-calculator/",
+    "height": 1900,
+    "state_versions": true,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/paycheck-calculator/\" title=\"Paycheck Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Paycheck Calculator by <a href=\"https://usa-calculators.com/paycheck-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Income Tax Calculator",
+    "description": "Federal and state income tax for the year",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/income-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/income-tax-calculator/",
+    "height": 1700,
+    "state_versions": true,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/income-tax-calculator/\" title=\"Income Tax Calculator\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Income Tax Calculator by <a href=\"https://usa-calculators.com/income-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Bonus Tax Calculator",
+    "description": "How much of a bonus is withheld, by state",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/bonus-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/bonus-tax-calculator/",
+    "height": 1650,
+    "state_versions": true,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/bonus-tax-calculator/\" title=\"Bonus Tax Calculator\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Bonus Tax Calculator by <a href=\"https://usa-calculators.com/bonus-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Paycheck Change Calculator",
+    "description": "How a paycheck changes from this year to the next, by state",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/guides/paycheck-changes/",
+    "frame": "https://usa-calculators.com/widget/guides/paycheck-changes/",
+    "height": 1050,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/guides/paycheck-changes/\" title=\"Paycheck Change Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Paycheck Change Calculator by <a href=\"https://usa-calculators.com/guides/paycheck-changes/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "W-4 Withholding Calculator",
+    "description": "Fill out Form W-4 so withholding matches your tax",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/w4-calculator/",
+    "frame": "https://usa-calculators.com/widget/w4-calculator/",
+    "height": 1750,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/w4-calculator/\" title=\"W-4 Withholding Calculator\" width=\"100%\" height=\"1750\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>W-4 Withholding Calculator by <a href=\"https://usa-calculators.com/w4-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Gross-Up Calculator",
+    "description": "Gross pay needed for a target net amount",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/gross-up-calculator/",
+    "frame": "https://usa-calculators.com/widget/gross-up-calculator/",
+    "height": 1050,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/gross-up-calculator/\" title=\"Gross-Up Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Gross-Up Calculator by <a href=\"https://usa-calculators.com/gross-up-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Severance Pay Tax Calculator",
+    "description": "Tax withheld from severance pay, by state",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/severance-pay-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/severance-pay-tax-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/severance-pay-tax-calculator/\" title=\"Severance Pay Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Severance Pay Tax Calculator by <a href=\"https://usa-calculators.com/severance-pay-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "PTO Payout Calculator",
+    "description": "Unused vacation payout after tax, with state payout rules",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/pto-payout-calculator/",
+    "frame": "https://usa-calculators.com/widget/pto-payout-calculator/",
+    "height": 1700,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/pto-payout-calculator/\" title=\"PTO Payout Calculator\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Payout Calculator by <a href=\"https://usa-calculators.com/pto-payout-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "No Tax on Overtime Calculator",
+    "description": "The federal overtime deduction, 2025–2028",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/no-tax-on-overtime-calculator/",
+    "frame": "https://usa-calculators.com/widget/no-tax-on-overtime-calculator/",
+    "height": 1050,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-overtime-calculator/\" title=\"No Tax on Overtime Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Overtime Calculator by <a href=\"https://usa-calculators.com/no-tax-on-overtime-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "No Tax on Tips Calculator",
+    "description": "The federal tips deduction, 2025–2028",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/no-tax-on-tips-calculator/",
+    "frame": "https://usa-calculators.com/widget/no-tax-on-tips-calculator/",
+    "height": 1050,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/no-tax-on-tips-calculator/\" title=\"No Tax on Tips Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>No Tax on Tips Calculator by <a href=\"https://usa-calculators.com/no-tax-on-tips-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "1099 Tax Calculator",
+    "description": "Self-employment tax and what to set aside",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/1099-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/1099-tax-calculator/",
+    "height": 1550,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/1099-tax-calculator/\" title=\"1099 Tax Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>1099 Tax Calculator by <a href=\"https://usa-calculators.com/1099-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Uber Driver Tax Calculator",
+    "description": "Rideshare and delivery driver taxes with the mileage deduction",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/uber-driver-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/uber-driver-tax-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/uber-driver-tax-calculator/\" title=\"Uber Driver Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Uber Driver Tax Calculator by <a href=\"https://usa-calculators.com/uber-driver-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "DoorDash Tax Calculator",
+    "description": "DoorDash Dasher taxes: miles, tips and quarterly payments",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/doordash-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/doordash-tax-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/doordash-tax-calculator/\" title=\"DoorDash Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>DoorDash Tax Calculator by <a href=\"https://usa-calculators.com/doordash-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Quarterly Estimated Tax Calculator",
+    "description": "Estimated tax payments and due dates",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/quarterly-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/quarterly-tax-calculator/",
+    "height": 1250,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/quarterly-tax-calculator/\" title=\"Quarterly Estimated Tax Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Quarterly Estimated Tax Calculator by <a href=\"https://usa-calculators.com/quarterly-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Underpayment Penalty Calculator",
+    "description": "IRS penalty for late or missed quarterly payments",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/underpayment-penalty-calculator/",
+    "frame": "https://usa-calculators.com/widget/underpayment-penalty-calculator/",
+    "height": 1800,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/underpayment-penalty-calculator/\" title=\"Underpayment Penalty Calculator\" width=\"100%\" height=\"1800\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Underpayment Penalty Calculator by <a href=\"https://usa-calculators.com/underpayment-penalty-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Tax Refund Calculator",
+    "description": "Your refund or what you owe at filing",
+    "topic": "Paycheck and tax",
+    "page": "https://usa-calculators.com/tax-refund-calculator/",
+    "frame": "https://usa-calculators.com/widget/tax-refund-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/tax-refund-calculator/\" title=\"Tax Refund Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax Refund Calculator by <a href=\"https://usa-calculators.com/tax-refund-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Overtime Calculator",
+    "description": "Overtime pay with federal and state rules",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/overtime-calculator/",
+    "frame": "https://usa-calculators.com/widget/overtime-calculator/",
+    "height": 1500,
+    "state_versions": true,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/\" title=\"Overtime Calculator\" width=\"100%\" height=\"1500\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Overtime Calculator by <a href=\"https://usa-calculators.com/overtime-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Minimum Wage by State",
+    "description": "Current minimum wage in every state and the next increase",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/minimum-wage/",
+    "frame": "https://usa-calculators.com/widget/minimum-wage/",
+    "height": 1400,
+    "state_versions": true,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/minimum-wage/\" title=\"Minimum Wage by State\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Minimum Wage by State by <a href=\"https://usa-calculators.com/minimum-wage/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Time Card Calculator",
+    "description": "Weekly hours with lunch breaks and overtime",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/time-card-calculator/",
+    "frame": "https://usa-calculators.com/widget/time-card-calculator/",
+    "height": 2050,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/time-card-calculator/\" title=\"Time Card Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Time Card Calculator by <a href=\"https://usa-calculators.com/time-card-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Hours Calculator",
+    "description": "Hours and minutes between two times",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/hours-calculator/",
+    "frame": "https://usa-calculators.com/widget/hours-calculator/",
+    "height": 1250,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/hours-calculator/\" title=\"Hours Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Hours Calculator by <a href=\"https://usa-calculators.com/hours-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Hourly to Salary Calculator",
+    "description": "Hourly wage to yearly, monthly and weekly pay",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/hourly-to-salary-calculator/",
+    "frame": "https://usa-calculators.com/widget/hourly-to-salary-calculator/",
+    "height": 1550,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/hourly-to-salary-calculator/\" title=\"Hourly to Salary Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Hourly to Salary Calculator by <a href=\"https://usa-calculators.com/hourly-to-salary-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Time and a Half Calculator",
+    "description": "1.5× pay rate and overtime earnings",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/time-and-a-half-calculator/",
+    "frame": "https://usa-calculators.com/widget/time-and-a-half-calculator/",
+    "height": 1200,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/time-and-a-half-calculator/\" title=\"Time and a Half Calculator\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Time and a Half Calculator by <a href=\"https://usa-calculators.com/time-and-a-half-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Minutes to Decimal Hours Converter",
+    "description": "Minutes to decimal hours for payroll",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/minutes-to-decimal/",
+    "frame": "https://usa-calculators.com/widget/minutes-to-decimal/",
+    "height": 2450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/minutes-to-decimal/\" title=\"Minutes to Decimal Hours Converter\" width=\"100%\" height=\"2450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Minutes to Decimal Hours Converter by <a href=\"https://usa-calculators.com/minutes-to-decimal/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Military Time Converter",
+    "description": "24-hour time to 12-hour AM/PM and back",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/military-time/",
+    "frame": "https://usa-calculators.com/widget/military-time/",
+    "height": 1200,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/military-time/\" title=\"Military Time Converter\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Military Time Converter by <a href=\"https://usa-calculators.com/military-time/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "PTO Calculator",
+    "description": "Paid time off accrual per pay period",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/pto-calculator/",
+    "frame": "https://usa-calculators.com/widget/pto-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/pto-calculator/\" title=\"PTO Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Calculator by <a href=\"https://usa-calculators.com/pto-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "PTO Hours to Days Calculator",
+    "description": "PTO hours to days for any shift",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/pto-hours-to-days-calculator/",
+    "frame": "https://usa-calculators.com/widget/pto-hours-to-days-calculator/",
+    "height": 1250,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/pto-hours-to-days-calculator/\" title=\"PTO Hours to Days Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Hours to Days Calculator by <a href=\"https://usa-calculators.com/pto-hours-to-days-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "PTO Optimizer",
+    "description": "The best days to take off this year",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/pto-optimizer/",
+    "frame": "https://usa-calculators.com/widget/pto-optimizer/",
+    "height": 2250,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/pto-optimizer/\" title=\"PTO Optimizer\" width=\"100%\" height=\"2250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>PTO Optimizer by <a href=\"https://usa-calculators.com/pto-optimizer/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Payroll Calendar",
+    "description": "Paydays for weekly, biweekly and semi-monthly pay",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/payroll-calendar/",
+    "frame": "https://usa-calculators.com/widget/payroll-calendar/",
+    "height": 1700,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/payroll-calendar/\" title=\"Payroll Calendar\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Payroll Calendar by <a href=\"https://usa-calculators.com/payroll-calendar/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Raise Calculator",
+    "description": "A raise in dollars, percent and take-home",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/raise-calculator/",
+    "frame": "https://usa-calculators.com/widget/raise-calculator/",
+    "height": 1250,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/raise-calculator/\" title=\"Raise Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Raise Calculator by <a href=\"https://usa-calculators.com/raise-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Job Offer Comparison Calculator",
+    "description": "Two job offers after tax, by state",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/job-offer-comparison-calculator/",
+    "frame": "https://usa-calculators.com/widget/job-offer-comparison-calculator/",
+    "height": 2150,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/job-offer-comparison-calculator/\" title=\"Job Offer Comparison Calculator\" width=\"100%\" height=\"2150\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Job Offer Comparison Calculator by <a href=\"https://usa-calculators.com/job-offer-comparison-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Car Sales Tax Calculator",
+    "description": "Sales tax and fees on a car, by state",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/car-sales-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/car-sales-tax-calculator/",
+    "height": 1900,
+    "state_versions": true,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-sales-tax-calculator/\" title=\"Car Sales Tax Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Sales Tax Calculator by <a href=\"https://usa-calculators.com/car-sales-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Tax, Title and License Calculator",
+    "description": "Tax, title and registration on a car, by state",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/tax-title-and-license-calculator/",
+    "frame": "https://usa-calculators.com/widget/tax-title-and-license-calculator/",
+    "height": 1650,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/tax-title-and-license-calculator/\" title=\"Tax, Title and License Calculator\" width=\"100%\" height=\"1650\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Tax, Title and License Calculator by <a href=\"https://usa-calculators.com/tax-title-and-license-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Car Payment Calculator",
+    "description": "Monthly car payment with tax and fees included",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/car-payment-calculator/",
+    "frame": "https://usa-calculators.com/widget/car-payment-calculator/",
+    "height": 2450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-payment-calculator/\" title=\"Car Payment Calculator\" width=\"100%\" height=\"2450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Payment Calculator by <a href=\"https://usa-calculators.com/car-payment-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Car Loan Interest Deduction Calculator",
+    "description": "The federal car loan interest deduction, 2025–2028",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/car-loan-interest-deduction-calculator/",
+    "frame": "https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/\" title=\"Car Loan Interest Deduction Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Car Loan Interest Deduction Calculator by <a href=\"https://usa-calculators.com/car-loan-interest-deduction-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Mileage Reimbursement Calculator",
+    "description": "IRS standard mileage rates for business, medical and charity",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/mileage-reimbursement-calculator/",
+    "frame": "https://usa-calculators.com/widget/mileage-reimbursement-calculator/",
+    "height": 1400,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/mileage-reimbursement-calculator/\" title=\"Mileage Reimbursement Calculator\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Mileage Reimbursement Calculator by <a href=\"https://usa-calculators.com/mileage-reimbursement-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Gas Cost Calculator",
+    "description": "Fuel cost of a trip and cost per mile",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/gas-cost-calculator/",
+    "frame": "https://usa-calculators.com/widget/gas-cost-calculator/",
+    "height": 1350,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/gas-cost-calculator/\" title=\"Gas Cost Calculator\" width=\"100%\" height=\"1350\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Gas Cost Calculator by <a href=\"https://usa-calculators.com/gas-cost-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Massachusetts Car Excise Tax Calculator",
+    "description": "Massachusetts motor vehicle excise bill",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/massachusetts-car-excise-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/",
+    "height": 1900,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/\" title=\"Massachusetts Car Excise Tax Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Massachusetts Car Excise Tax Calculator by <a href=\"https://usa-calculators.com/massachusetts-car-excise-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Maine Car Excise Tax Calculator",
+    "description": "Maine motor vehicle excise tax by year",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/maine-car-excise-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/maine-car-excise-tax-calculator/",
+    "height": 1550,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/maine-car-excise-tax-calculator/\" title=\"Maine Car Excise Tax Calculator\" width=\"100%\" height=\"1550\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Maine Car Excise Tax Calculator by <a href=\"https://usa-calculators.com/maine-car-excise-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Connecticut Car Tax Calculator",
+    "description": "Connecticut car property tax by town",
+    "topic": "Car and driving",
+    "page": "https://usa-calculators.com/connecticut-car-tax-calculator/",
+    "frame": "https://usa-calculators.com/widget/connecticut-car-tax-calculator/",
+    "height": 2050,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/connecticut-car-tax-calculator/\" title=\"Connecticut Car Tax Calculator\" width=\"100%\" height=\"2050\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Connecticut Car Tax Calculator by <a href=\"https://usa-calculators.com/connecticut-car-tax-calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Trump Account Calculator",
+    "description": "A child's Trump Account at 18 and later",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/calculator/",
+    "frame": "https://usa-calculators.com/widget/trump-account/calculator/",
+    "height": 2700,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/calculator/\" title=\"Trump Account Calculator\" width=\"100%\" height=\"2700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Calculator by <a href=\"https://usa-calculators.com/trump-account/calculator/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Dell $250 ZIP Code Check",
+    "description": "Whether a ZIP code qualifies for the Dell $250 and the Shotwell SpaceX share",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/dell-250/",
+    "frame": "https://usa-calculators.com/widget/trump-account/dell-250/",
+    "height": 700,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/dell-250/\" title=\"Dell $250 ZIP Code Check\" width=\"100%\" height=\"700\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Dell $250 ZIP Code Check by <a href=\"https://usa-calculators.com/trump-account/dell-250/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Trump Account Employer Finder",
+    "description": "Search of employers that add money to Trump Accounts",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/employers/",
+    "frame": "https://usa-calculators.com/widget/trump-account/employers/",
+    "height": 1450,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/employers/\" title=\"Trump Account Employer Finder\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Employer Finder by <a href=\"https://usa-calculators.com/trump-account/employers/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Trump Account Gift Finder",
+    "description": "Which gifts a child can get, by birth year, state and ZIP code",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/gifts/",
+    "frame": "https://usa-calculators.com/widget/trump-account/gifts/",
+    "height": 1750,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/gifts/\" title=\"Trump Account Gift Finder\" width=\"100%\" height=\"1750\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account Gift Finder by <a href=\"https://usa-calculators.com/trump-account/gifts/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "SpaceX Shares Calculator",
+    "description": "What gifted SpaceX shares could be worth at 18",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/spacex-shares/",
+    "frame": "https://usa-calculators.com/widget/trump-account/spacex-shares/",
+    "height": 1900,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/spacex-shares/\" title=\"SpaceX Shares Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>SpaceX Shares Calculator by <a href=\"https://usa-calculators.com/trump-account/spacex-shares/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Trump Account vs 529 Calculator",
+    "description": "Trump Account, 529, Roth IRA and UTMA side by side",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/vs-529/",
+    "frame": "https://usa-calculators.com/widget/trump-account/vs-529/",
+    "height": 1900,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/vs-529/\" title=\"Trump Account vs 529 Calculator\" width=\"100%\" height=\"1900\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account vs 529 Calculator by <a href=\"https://usa-calculators.com/trump-account/vs-529/\">USA Calculators</a></p>"
+  },
+  {
+    "name": "Trump Account at 18 Calculator",
+    "description": "What is left after tax when the money comes out",
+    "topic": "Trump Account",
+    "page": "https://usa-calculators.com/trump-account/at-18/",
+    "frame": "https://usa-calculators.com/widget/trump-account/at-18/",
+    "height": 1300,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/trump-account/at-18/\" title=\"Trump Account at 18 Calculator\" width=\"100%\" height=\"1300\" loading=\"lazy\" style=\"border:0;width:100%;max-width:760px\"></iframe>\n<p>Trump Account at 18 Calculator by <a href=\"https://usa-calculators.com/trump-account/at-18/\">USA Calculators</a></p>"
+  }
 ]
