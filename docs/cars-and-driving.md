@@ -42,7 +42,7 @@ Tax, title and registration on a car, by state. [Open it](https://usa-calculator
 Monthly car payment with tax and fees included. [Open it](https://usa-calculators.com/car-payment-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Payment Calculator by <a href="https://usa-calculators.com/car-payment-calculator/">USA Calculators</a></p>
 ```
 
@@ -51,16 +51,16 @@ Monthly car payment with tax and fees included. [Open it](https://usa-calculator
 The federal car loan interest deduction, 2025–2028. [Open it](https://usa-calculators.com/car-loan-interest-deduction-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/" title="Car Loan Interest Deduction Calculator" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/" title="Car Loan Interest Deduction Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Car Loan Interest Deduction Calculator by <a href="https://usa-calculators.com/car-loan-interest-deduction-calculator/">USA Calculators</a></p>
 ```
 
 ## Mileage Reimbursement Calculator
 
-IRS standard mileage rates for business, medical and charity. [Open it](https://usa-calculators.com/mileage-reimbursement-calculator/)
+IRS mileage rates: business, medical, charity. [Open it](https://usa-calculators.com/mileage-reimbursement-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/mileage-reimbursement-calculator/" title="Mileage Reimbursement Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/mileage-reimbursement-calculator/" title="Mileage Reimbursement Calculator" width="100%" height="1350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Mileage Reimbursement Calculator by <a href="https://usa-calculators.com/mileage-reimbursement-calculator/">USA Calculators</a></p>
 ```
 

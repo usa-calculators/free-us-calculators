@@ -5,7 +5,7 @@
 Yes. Copy this code into the HTML of your page. It covers federal tax, Social Security, Medicare and state tax in all 50 states and DC.
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 

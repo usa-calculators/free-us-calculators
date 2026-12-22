@@ -31,7 +31,7 @@ Take-home pay, withholding, bonuses, tips, overtime and self-employment tax. Cop
 Take-home pay after federal, FICA and state taxes. [Open it](https://usa-calculators.com/paycheck-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 
@@ -67,7 +67,7 @@ How a paycheck changes from this year to the next, by state. [Open it](https://u
 Fill out Form W-4 so withholding matches your tax. [Open it](https://usa-calculators.com/w4-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/w4-calculator/" title="W-4 Withholding Calculator" width="100%" height="1750" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/w4-calculator/" title="W-4 Withholding Calculator" width="100%" height="1700" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>W-4 Withholding Calculator by <a href="https://usa-calculators.com/w4-calculator/">USA Calculators</a></p>
 ```
 
@@ -91,10 +91,10 @@ Tax withheld from severance pay, by state. [Open it](https://usa-calculators.com
 
 ## PTO Payout Calculator
 
-Unused vacation payout after tax, with state payout rules. [Open it](https://usa-calculators.com/pto-payout-calculator/)
+Unused vacation payout after tax, by state. [Open it](https://usa-calculators.com/pto-payout-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-payout-calculator/" title="PTO Payout Calculator" width="100%" height="1700" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/pto-payout-calculator/" title="PTO Payout Calculator" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>PTO Payout Calculator by <a href="https://usa-calculators.com/pto-payout-calculator/">USA Calculators</a></p>
 ```
 
@@ -127,19 +127,19 @@ Self-employment tax and what to set aside. [Open it](https://usa-calculators.com
 
 ## Uber Driver Tax Calculator
 
-Rideshare and delivery driver taxes with the mileage deduction. [Open it](https://usa-calculators.com/uber-driver-tax-calculator/)
+Rideshare and delivery taxes with mileage. [Open it](https://usa-calculators.com/uber-driver-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/uber-driver-tax-calculator/" title="Uber Driver Tax Calculator" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/uber-driver-tax-calculator/" title="Uber Driver Tax Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Uber Driver Tax Calculator by <a href="https://usa-calculators.com/uber-driver-tax-calculator/">USA Calculators</a></p>
 ```
 
 ## DoorDash Tax Calculator
 
-DoorDash Dasher taxes: miles, tips and quarterly payments. [Open it](https://usa-calculators.com/doordash-tax-calculator/)
+Dasher taxes: miles, tips and quarterly dates. [Open it](https://usa-calculators.com/doordash-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/doordash-tax-calculator/" title="DoorDash Tax Calculator" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/doordash-tax-calculator/" title="DoorDash Tax Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>DoorDash Tax Calculator by <a href="https://usa-calculators.com/doordash-tax-calculator/">USA Calculators</a></p>
 ```
 

@@ -110,7 +110,7 @@ Paid time off accrual per pay period. [Open it](https://usa-calculators.com/pto-
 PTO hours to days for any shift. [Open it](https://usa-calculators.com/pto-hours-to-days-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-hours-to-days-calculator/" title="PTO Hours to Days Calculator" width="100%" height="1250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/pto-hours-to-days-calculator/" title="PTO Hours to Days Calculator" width="100%" height="1200" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>PTO Hours to Days Calculator by <a href="https://usa-calculators.com/pto-hours-to-days-calculator/">USA Calculators</a></p>
 ```
 
@@ -128,7 +128,7 @@ The best days to take off this year. [Open it](https://usa-calculators.com/pto-o
 Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calculators.com/payroll-calendar/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar" width="100%" height="1700" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Payroll Calendar by <a href="https://usa-calculators.com/payroll-calendar/">USA Calculators</a></p>
 ```
 
@@ -146,6 +146,6 @@ A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com
 Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-offer-comparison-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="2100" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Job Offer Comparison Calculator by <a href="https://usa-calculators.com/job-offer-comparison-calculator/">USA Calculators</a></p>
 ```

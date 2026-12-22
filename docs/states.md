@@ -24,7 +24,7 @@ https://usa-calculators.com/widget/paycheck-calculator/new-york/
 Example: take-home pay in Ohio.
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/ohio/" title="Ohio Paycheck Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/ohio/" title="Ohio Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Ohio Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/ohio/">USA Calculators</a></p>
 ```
 

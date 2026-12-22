@@ -18,7 +18,7 @@ Copy-paste code for 46 calculators from [usa-calculators.com](https://usa-calcul
 Paste this into an HTML block on your page:
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1900" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 
@@ -61,12 +61,12 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [W-4 Withholding Calculator](docs/paycheck-and-tax.md#w-4-withholding-calculator) | Fill out Form W-4 so withholding matches your tax |
 | [Gross-Up Calculator](docs/paycheck-and-tax.md#gross-up-calculator) | Gross pay needed for a target net amount |
 | [Severance Pay Tax Calculator](docs/paycheck-and-tax.md#severance-pay-tax-calculator) | Tax withheld from severance pay, by state |
-| [PTO Payout Calculator](docs/paycheck-and-tax.md#pto-payout-calculator) | Unused vacation payout after tax, with state payout rules |
+| [PTO Payout Calculator](docs/paycheck-and-tax.md#pto-payout-calculator) | Unused vacation payout after tax, by state |
 | [No Tax on Overtime Calculator](docs/paycheck-and-tax.md#no-tax-on-overtime-calculator) | The federal overtime deduction, 2025–2028 |
 | [No Tax on Tips Calculator](docs/paycheck-and-tax.md#no-tax-on-tips-calculator) | The federal tips deduction, 2025–2028 |
 | [1099 Tax Calculator](docs/paycheck-and-tax.md#1099-tax-calculator) | Self-employment tax and what to set aside |
-| [Uber Driver Tax Calculator](docs/paycheck-and-tax.md#uber-driver-tax-calculator) | Rideshare and delivery driver taxes with the mileage deduction |
-| [DoorDash Tax Calculator](docs/paycheck-and-tax.md#doordash-tax-calculator) | DoorDash Dasher taxes: miles, tips and quarterly payments |
+| [Uber Driver Tax Calculator](docs/paycheck-and-tax.md#uber-driver-tax-calculator) | Rideshare and delivery taxes with mileage |
+| [DoorDash Tax Calculator](docs/paycheck-and-tax.md#doordash-tax-calculator) | Dasher taxes: miles, tips and quarterly dates |
 | [Quarterly Estimated Tax Calculator](docs/paycheck-and-tax.md#quarterly-estimated-tax-calculator) | Estimated tax payments and due dates |
 | [Underpayment Penalty Calculator](docs/paycheck-and-tax.md#underpayment-penalty-calculator) | IRS penalty for late or missed quarterly payments |
 | [Tax Refund Calculator](docs/paycheck-and-tax.md#tax-refund-calculator) | Your refund or what you owe at filing |
@@ -102,7 +102,7 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [Tax, Title and License Calculator](docs/cars-and-driving.md#tax-title-and-license-calculator) | Tax, title and registration on a car, by state |
 | [Car Payment Calculator](docs/cars-and-driving.md#car-payment-calculator) | Monthly car payment with tax and fees included |
 | [Car Loan Interest Deduction Calculator](docs/cars-and-driving.md#car-loan-interest-deduction-calculator) | The federal car loan interest deduction, 2025–2028 |
-| [Mileage Reimbursement Calculator](docs/cars-and-driving.md#mileage-reimbursement-calculator) | IRS standard mileage rates for business, medical and charity |
+| [Mileage Reimbursement Calculator](docs/cars-and-driving.md#mileage-reimbursement-calculator) | IRS mileage rates: business, medical, charity |
 | [Gas Cost Calculator](docs/cars-and-driving.md#gas-cost-calculator) | Fuel cost of a trip and cost per mile |
 | [Massachusetts Car Excise Tax Calculator](docs/cars-and-driving.md#massachusetts-car-excise-tax-calculator) | Massachusetts motor vehicle excise bill |
 | [Maine Car Excise Tax Calculator](docs/cars-and-driving.md#maine-car-excise-tax-calculator) | Maine motor vehicle excise tax by year |
