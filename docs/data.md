@@ -9,6 +9,7 @@ These tables have one row for each state and DC. They live on usa-calculators.co
 | Final paycheck deadlines | [final-paycheck-laws-by-state.csv](https://usa-calculators.com/guides/final-paycheck-laws-by-state/final-paycheck-laws-by-state.csv) |
 | Unused vacation payout | [pto-payout-laws-by-state.csv](https://usa-calculators.com/guides/pto-payout-laws-by-state/pto-payout-laws-by-state.csv) |
 | Meal and rest breaks | [meal-and-rest-break-laws-by-state.csv](https://usa-calculators.com/guides/meal-and-rest-break-laws-by-state/meal-and-rest-break-laws-by-state.csv) |
+| Hourly wage needed for a one-bedroom rent, against the median and minimum wage | [wage-needed-for-rent-by-state.csv](https://usa-calculators.com/hourly-to-salary-calculator/wage-needed-for-rent-by-state.csv) |
 | Take-home pay at several salaries | [take-home-by-state.csv](https://usa-calculators.com/paycheck-calculator/take-home-by-state.csv) |
 | State income tax | [state-income-tax-by-state.csv](https://usa-calculators.com/income-tax-calculator/state-income-tax-by-state.csv) |
 | Car sales tax and fees | [car-sales-tax-by-state.csv](https://usa-calculators.com/car-sales-tax-by-state.csv) |
