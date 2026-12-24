@@ -24,8 +24,8 @@ Sales tax, title and registration, excise tax, payments and mileage. Copy a bloc
 Sales tax and fees on a car, by state. [Open it](https://usa-calculators.com/car-sales-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/" title="Car Sales Tax Calculator" width="100%" height="1550" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Car Sales Tax Calculator by <a href="https://usa-calculators.com/car-sales-tax-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/?by=0" title="Car Sales Tax Calculator" width="100%" height="1550" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/car-sales-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Tax, Title and License Calculator
@@ -33,8 +33,8 @@ Sales tax and fees on a car, by state. [Open it](https://usa-calculators.com/car
 Tax, title and registration on a car, by state. [Open it](https://usa-calculators.com/tax-title-and-license-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/tax-title-and-license-calculator/" title="Tax, Title and License Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Tax, Title and License Calculator by <a href="https://usa-calculators.com/tax-title-and-license-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/tax-title-and-license-calculator/?by=0" title="Tax, Title and License Calculator" width="100%" height="1400" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/tax-title-and-license-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Car Payment Calculator
@@ -42,8 +42,8 @@ Tax, title and registration on a car, by state. [Open it](https://usa-calculator
 Monthly car payment with tax and fees included. [Open it](https://usa-calculators.com/car-payment-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-payment-calculator/" title="Car Payment Calculator" width="100%" height="2250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Car Payment Calculator by <a href="https://usa-calculators.com/car-payment-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/car-payment-calculator/?by=0" title="Car Payment Calculator" width="100%" height="2250" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/car-payment-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Car Loan Interest Deduction Calculator
@@ -51,8 +51,8 @@ Monthly car payment with tax and fees included. [Open it](https://usa-calculator
 The federal car loan interest deduction, 2025–2028. [Open it](https://usa-calculators.com/car-loan-interest-deduction-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/" title="Car Loan Interest Deduction Calculator" width="100%" height="1350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Car Loan Interest Deduction Calculator by <a href="https://usa-calculators.com/car-loan-interest-deduction-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/car-loan-interest-deduction-calculator/?by=0" title="Car Loan Interest Deduction Calculator" width="100%" height="1350" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/car-loan-interest-deduction-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Mileage Reimbursement Calculator
@@ -60,8 +60,8 @@ The federal car loan interest deduction, 2025–2028. [Open it](https://usa-calc
 IRS mileage rates: business, medical, charity. [Open it](https://usa-calculators.com/mileage-reimbursement-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/mileage-reimbursement-calculator/" title="Mileage Reimbursement Calculator" width="100%" height="1150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Mileage Reimbursement Calculator by <a href="https://usa-calculators.com/mileage-reimbursement-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/mileage-reimbursement-calculator/?by=0" title="Mileage Reimbursement Calculator" width="100%" height="1150" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/mileage-reimbursement-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Gas Cost Calculator
@@ -69,8 +69,8 @@ IRS mileage rates: business, medical, charity. [Open it](https://usa-calculators
 Fuel cost of a trip and cost per mile. [Open it](https://usa-calculators.com/gas-cost-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/gas-cost-calculator/" title="Gas Cost Calculator" width="100%" height="1150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Gas Cost Calculator by <a href="https://usa-calculators.com/gas-cost-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/gas-cost-calculator/?by=0" title="Gas Cost Calculator" width="100%" height="1150" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/gas-cost-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Massachusetts Car Excise Tax Calculator
@@ -78,8 +78,8 @@ Fuel cost of a trip and cost per mile. [Open it](https://usa-calculators.com/gas
 Massachusetts motor vehicle excise bill. [Open it](https://usa-calculators.com/massachusetts-car-excise-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/" title="Massachusetts Car Excise Tax Calculator" width="100%" height="1400" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Massachusetts Car Excise Tax Calculator by <a href="https://usa-calculators.com/massachusetts-car-excise-tax-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/massachusetts-car-excise-tax-calculator/?by=0" title="Massachusetts Car Excise Tax Calculator" width="100%" height="1400" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/massachusetts-car-excise-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Maine Car Excise Tax Calculator
@@ -87,8 +87,8 @@ Massachusetts motor vehicle excise bill. [Open it](https://usa-calculators.com/m
 Maine motor vehicle excise tax by year. [Open it](https://usa-calculators.com/maine-car-excise-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/maine-car-excise-tax-calculator/" title="Maine Car Excise Tax Calculator" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Maine Car Excise Tax Calculator by <a href="https://usa-calculators.com/maine-car-excise-tax-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/maine-car-excise-tax-calculator/?by=0" title="Maine Car Excise Tax Calculator" width="100%" height="1450" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/maine-car-excise-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Connecticut Car Tax Calculator
@@ -96,6 +96,6 @@ Maine motor vehicle excise tax by year. [Open it](https://usa-calculators.com/ma
 Connecticut car property tax by town. [Open it](https://usa-calculators.com/connecticut-car-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/connecticut-car-tax-calculator/" title="Connecticut Car Tax Calculator" width="100%" height="1650" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Connecticut Car Tax Calculator by <a href="https://usa-calculators.com/connecticut-car-tax-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/connecticut-car-tax-calculator/?by=0" title="Connecticut Car Tax Calculator" width="100%" height="1650" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/connecticut-car-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```

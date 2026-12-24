@@ -18,8 +18,8 @@ Copy-paste code for 46 calculators from [usa-calculators.com](https://usa-calcul
 Paste this into an HTML block on your page:
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/?by=0" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/paycheck-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 Step-by-step help for WordPress, Wix, Squarespace, Webflow, Ghost and React: [How to add a calculator](docs/how-to-add.md).
@@ -88,7 +88,7 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [PTO Calculator](docs/work-and-hours.md#pto-calculator) | Paid time off accrual per pay period |
 | [PTO Hours to Days Calculator](docs/work-and-hours.md#pto-hours-to-days-calculator) | PTO hours to days for any shift |
 | [PTO Optimizer](docs/work-and-hours.md#pto-optimizer) | The best days to take off this year |
-| [Payroll Calendar](docs/work-and-hours.md#payroll-calendar) | Paydays for weekly, biweekly and semi-monthly pay |
+| [Payroll Calendar](docs/work-and-hours.md#payroll-calendar) | Your paydays by month |
 | [Raise Calculator](docs/work-and-hours.md#raise-calculator) | A raise in dollars, percent and take-home |
 | [Job Offer Comparison Calculator](docs/work-and-hours.md#job-offer-comparison-calculator) | Two job offers after tax, by state |
 

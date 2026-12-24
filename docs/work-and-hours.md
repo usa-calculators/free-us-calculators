@@ -29,8 +29,8 @@ Hours, time cards, overtime pay, PTO, paydays, raises and job offers. Copy a blo
 Overtime pay with federal and state rules. [Open it](https://usa-calculators.com/overtime-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/overtime-calculator/" title="Overtime Calculator" width="100%" height="1250" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Overtime Calculator by <a href="https://usa-calculators.com/overtime-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/overtime-calculator/?by=0" title="Overtime Calculator" width="100%" height="1250" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/overtime-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Minimum Wage by State
@@ -38,8 +38,8 @@ Overtime pay with federal and state rules. [Open it](https://usa-calculators.com
 Current minimum wage in every state and the next increase. [Open it](https://usa-calculators.com/minimum-wage/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/minimum-wage/" title="Minimum Wage by State" width="100%" height="1150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Minimum Wage by State by <a href="https://usa-calculators.com/minimum-wage/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/minimum-wage/?by=0" title="Minimum Wage by State" width="100%" height="1150" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/minimum-wage/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Time Card Calculator
@@ -47,8 +47,8 @@ Current minimum wage in every state and the next increase. [Open it](https://usa
 Weekly hours with lunch breaks and overtime. [Open it](https://usa-calculators.com/time-card-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/time-card-calculator/" title="Time Card Calculator" width="100%" height="1950" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Time Card Calculator by <a href="https://usa-calculators.com/time-card-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/time-card-calculator/?by=0" title="Time Card Calculator" width="100%" height="1950" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/time-card-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Hours Calculator
@@ -56,8 +56,8 @@ Weekly hours with lunch breaks and overtime. [Open it](https://usa-calculators.c
 Hours and minutes between two times. [Open it](https://usa-calculators.com/hours-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/hours-calculator/" title="Hours Calculator" width="100%" height="1050" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Hours Calculator by <a href="https://usa-calculators.com/hours-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/hours-calculator/?by=0" title="Hours Calculator" width="100%" height="1050" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/hours-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Hourly to Salary Calculator
@@ -65,8 +65,8 @@ Hours and minutes between two times. [Open it](https://usa-calculators.com/hours
 Hourly wage to yearly, monthly and weekly pay. [Open it](https://usa-calculators.com/hourly-to-salary-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/hourly-to-salary-calculator/" title="Hourly to Salary Calculator" width="100%" height="1350" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Hourly to Salary Calculator by <a href="https://usa-calculators.com/hourly-to-salary-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/hourly-to-salary-calculator/?by=0" title="Hourly to Salary Calculator" width="100%" height="1350" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/hourly-to-salary-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Time and a Half Calculator
@@ -74,8 +74,8 @@ Hourly wage to yearly, monthly and weekly pay. [Open it](https://usa-calculators
 1.5× pay rate and overtime earnings. [Open it](https://usa-calculators.com/time-and-a-half-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/time-and-a-half-calculator/" title="Time and a Half Calculator" width="100%" height="1000" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Time and a Half Calculator by <a href="https://usa-calculators.com/time-and-a-half-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/time-and-a-half-calculator/?by=0" title="Time and a Half Calculator" width="100%" height="1000" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/time-and-a-half-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Minutes to Decimal Hours Converter
@@ -83,8 +83,8 @@ Hourly wage to yearly, monthly and weekly pay. [Open it](https://usa-calculators
 Minutes to decimal hours for payroll. [Open it](https://usa-calculators.com/minutes-to-decimal/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/minutes-to-decimal/" title="Minutes to Decimal Hours Converter" width="100%" height="1750" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Minutes to Decimal Hours Converter by <a href="https://usa-calculators.com/minutes-to-decimal/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/minutes-to-decimal/?by=0" title="Minutes to Decimal Hours Converter" width="100%" height="1750" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/minutes-to-decimal/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Military Time Converter
@@ -92,8 +92,8 @@ Minutes to decimal hours for payroll. [Open it](https://usa-calculators.com/minu
 24-hour time to 12-hour AM/PM and back. [Open it](https://usa-calculators.com/military-time/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/military-time/" title="Military Time Converter" width="100%" height="1050" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Military Time Converter by <a href="https://usa-calculators.com/military-time/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/military-time/?by=0" title="Military Time Converter" width="100%" height="1050" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/military-time/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## PTO Calculator
@@ -101,8 +101,8 @@ Minutes to decimal hours for payroll. [Open it](https://usa-calculators.com/minu
 Paid time off accrual per pay period. [Open it](https://usa-calculators.com/pto-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-calculator/" title="PTO Calculator" width="100%" height="1150" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>PTO Calculator by <a href="https://usa-calculators.com/pto-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/pto-calculator/?by=0" title="PTO Calculator" width="100%" height="1150" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/pto-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## PTO Hours to Days Calculator
@@ -110,8 +110,8 @@ Paid time off accrual per pay period. [Open it](https://usa-calculators.com/pto-
 PTO hours to days for any shift. [Open it](https://usa-calculators.com/pto-hours-to-days-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-hours-to-days-calculator/" title="PTO Hours to Days Calculator" width="100%" height="1050" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>PTO Hours to Days Calculator by <a href="https://usa-calculators.com/pto-hours-to-days-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/pto-hours-to-days-calculator/?by=0" title="PTO Hours to Days Calculator" width="100%" height="1050" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/pto-hours-to-days-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## PTO Optimizer
@@ -119,17 +119,17 @@ PTO hours to days for any shift. [Open it](https://usa-calculators.com/pto-hours
 The best days to take off this year. [Open it](https://usa-calculators.com/pto-optimizer/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/pto-optimizer/" title="PTO Optimizer" width="100%" height="1950" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>PTO Optimizer by <a href="https://usa-calculators.com/pto-optimizer/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/pto-optimizer/?by=0" title="PTO Optimizer" width="100%" height="1950" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/pto-optimizer/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Payroll Calendar
 
-Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calculators.com/payroll-calendar/)
+Your paydays by month. [Open it](https://usa-calculators.com/payroll-calendar/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/payroll-calendar/" title="Payroll Calendar" width="100%" height="1450" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Payroll Calendar by <a href="https://usa-calculators.com/payroll-calendar/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/payroll-calendar/?by=0" title="Payroll Calendar" width="100%" height="1450" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/payroll-calendar/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Raise Calculator
@@ -137,8 +137,8 @@ Paydays for weekly, biweekly and semi-monthly pay. [Open it](https://usa-calcula
 A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com/raise-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/raise-calculator/" title="Raise Calculator" width="100%" height="1100" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Raise Calculator by <a href="https://usa-calculators.com/raise-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/raise-calculator/?by=0" title="Raise Calculator" width="100%" height="1100" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/raise-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Job Offer Comparison Calculator
@@ -146,6 +146,6 @@ A raise in dollars, percent and take-home. [Open it](https://usa-calculators.com
 Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-offer-comparison-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/" title="Job Offer Comparison Calculator" width="100%" height="1750" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Job Offer Comparison Calculator by <a href="https://usa-calculators.com/job-offer-comparison-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/?by=0" title="Job Offer Comparison Calculator" width="100%" height="1750" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/job-offer-comparison-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```

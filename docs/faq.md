@@ -5,8 +5,8 @@
 Yes. Copy this code into the HTML of your page. It covers federal tax, Social Security, Medicare and state tax in all 50 states and DC.
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
-<p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/?by=0" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/paycheck-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
 ## Can I use the calculators on a commercial site?
@@ -31,7 +31,7 @@ They stay in the reader's browser. Salaries and other inputs are not sent to us 
 
 ## Are there ads inside?
 
-No. The frame holds the calculator and a small credit line.
+No. The frame holds only the calculator; one short line under it names the source.
 
 ## Will it slow down my page?
 

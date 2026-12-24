@@ -24,13 +24,13 @@ export default function UsaCalculator({ path, title, theme, initialHeight = 1300
     <>
       <iframe
         ref={frame}
-        src={`${ORIGIN}/widget${path}${theme ? `?t=${theme}` : ""}`}
+        src={`${ORIGIN}/widget${path}?by=0${theme ? `&t=${theme}` : ""}`}
         title={title}
         loading="lazy"
-        style={{ border: 0, width: "100%", maxWidth: 760, height }}
+        style={{ display: "block", margin: "0 auto", border: 0, width: "100%", maxWidth: 760, colorScheme: theme || "light dark", height }}
       />
-      <p>
-        {title} by <a href={`${ORIGIN}${path}`}>USA Calculators</a>
+      <p style={{ maxWidth: 760, margin: "4px auto 24px", textAlign: "center", font: "12px/1.5 system-ui, sans-serif", color: "#767676" }}>
+        Calculated with <a href={`${ORIGIN}${path}`} style={{ color: "inherit", fontWeight: 600 }}>usa-calculators.com</a>
       </p>
     </>
   );
