@@ -18,7 +18,7 @@ The picture above works like the automatic look: it changes with your device.
 ## Automatic
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 
@@ -27,14 +27,14 @@ The picture above works like the automatic look: it changes with your device.
 Choose this when your site has only a light design.
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/?t=light" title="Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/?t=light" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 
 ## Always dark
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paycheck-calculator/?t=dark" title="Paycheck Calculator" width="100%" height="1850" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
+<iframe src="https://usa-calculators.com/widget/paycheck-calculator/?t=dark" title="Paycheck Calculator" width="100%" height="1600" loading="lazy" style="border:0;width:100%;max-width:760px"></iframe>
 <p>Paycheck Calculator by <a href="https://usa-calculators.com/paycheck-calculator/">USA Calculators</a></p>
 ```
 
