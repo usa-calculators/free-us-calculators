@@ -24,7 +24,7 @@ Sales tax, title and registration, excise tax, payments and mileage. Copy a bloc
 Sales tax and fees on a car, by state. [Open it](https://usa-calculators.com/car-sales-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/?by=0" title="Car Sales Tax Calculator" width="100%" height="1550" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-sales-tax-calculator/?by=0" title="Car Sales Tax Calculator" width="100%" height="1700" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/car-sales-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -42,7 +42,7 @@ Tax, title and registration on a car, by state. [Open it](https://usa-calculator
 Monthly car payment with tax and fees included. [Open it](https://usa-calculators.com/car-payment-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/car-payment-calculator/?by=0" title="Car Payment Calculator" width="100%" height="2250" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/car-payment-calculator/?by=0" title="Car Payment Calculator" width="100%" height="2200" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/car-payment-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -96,6 +96,6 @@ Maine motor vehicle excise tax by year. [Open it](https://usa-calculators.com/ma
 Connecticut car property tax by town. [Open it](https://usa-calculators.com/connecticut-car-tax-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/connecticut-car-tax-calculator/?by=0" title="Connecticut Car Tax Calculator" width="100%" height="1650" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/connecticut-car-tax-calculator/?by=0" title="Connecticut Car Tax Calculator" width="100%" height="1600" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/connecticut-car-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```

@@ -38,6 +38,16 @@ That is 44 hours at $25 an hour.
 
 California counts 2 extra hours on each of the four long days. The same hour is never counted twice.
 
+## Two pay rates or a bonus in one week
+
+Overtime is based on the regular rate: the week's pay divided by the hours worked.
+
+- **Two rates:** 30 hours at $18 and 15 hours at $24 are $900 for 45 hours, or $20 an hour. The 5 overtime hours add half of that, $50. The week pays $950.
+- **A promised bonus:** it goes into the regular rate too. $90 over 45 hours is $2 an hour, so 5 overtime hours add $5.
+- **California** divides a flat bonus by the regular hours only and pays 1.5 times the result. The same $90 over 40 regular hours is $2.25, so 5 overtime hours add $16.88.
+
+The rules are in [29 CFR 778.115](https://www.ecfr.gov/current/title-29/section-778.115), [778.209](https://www.ecfr.gov/current/title-29/section-778.209) and California's [overtime FAQ](https://www.dir.ca.gov/dlse/faq_overtime.htm).
+
 ## Salaried workers
 
 Some salaried workers are exempt from overtime when they earn more than a set amount. Several states set a higher amount than federal law, and it often changes in January. The current figures are in the [list by state](https://usa-calculators.com/guides/overtime-exempt-salary-by-state/).

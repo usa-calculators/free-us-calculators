@@ -29,7 +29,7 @@ Hours, time cards, overtime pay, PTO, paydays, raises and job offers. Copy a blo
 Overtime pay with federal and state rules. [Open it](https://usa-calculators.com/overtime-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/overtime-calculator/?by=0" title="Overtime Calculator" width="100%" height="1250" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/overtime-calculator/?by=0" title="Overtime Calculator" width="100%" height="1300" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/overtime-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
