@@ -16,6 +16,8 @@ https://usa-calculators.com/widget/paycheck-calculator/new-york/
 | [Minimum Wage by State](https://usa-calculators.com/minimum-wage/) | `https://usa-calculators.com/widget/minimum-wage/STATE/` |
 | [Car Sales Tax Calculator](https://usa-calculators.com/car-sales-tax-calculator/) | `https://usa-calculators.com/widget/car-sales-tax-calculator/STATE/` |
 
+The [Unemployment Calculator](https://usa-calculators.com/unemployment-calculator/) and [Paid Family and Maternity Leave Calculator](https://usa-calculators.com/paid-family-leave-calculator/) have versions for some states so far. Choose the calculator on the [embed page](https://usa-calculators.com/embed/) to see which.
+
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="../images/overtime-calculator-light.png">
   <img alt="Overtime calculator for California" src="../images/overtime-calculator-dark.png" width="620">

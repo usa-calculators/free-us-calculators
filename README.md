@@ -1,6 +1,6 @@
 # Free US paycheck, tax and work-hours calculators for any website
 
-Copy-paste code for 46 calculators from [usa-calculators.com](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
+Copy-paste code for 48 calculators from [usa-calculators.com](https://usa-calculators.com/), plus a React component, working examples and open data on pay rules in all 50 states and DC.
 
 - Free for blogs, newsrooms, schools, HR pages and company sites. No sign-up and no API key.
 - Always the current rules. When a tax rate or a minimum wage changes, the calculator on your page changes too. You don't update anything.
@@ -91,6 +91,8 @@ On WordPress? Here is [a guide with fixes for common problems](docs/wordpress.md
 | [Payroll Calendar](docs/work-and-hours.md#payroll-calendar) | Your paydays by month |
 | [Raise Calculator](docs/work-and-hours.md#raise-calculator) | A raise in dollars, percent and take-home |
 | [Job Offer Comparison Calculator](docs/work-and-hours.md#job-offer-comparison-calculator) | Two job offers after tax, by state |
+| [Unemployment Calculator](docs/work-and-hours.md#unemployment-calculator) | Weekly unemployment pay in any state |
+| [Paid Family and Maternity Leave Calculator](docs/work-and-hours.md#paid-family-and-maternity-leave-calculator) | Paid leave for a birth, family or illness, by state |
 
 ### Car and driving calculators
 

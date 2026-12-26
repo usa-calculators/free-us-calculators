@@ -1,6 +1,6 @@
 # Work and hours calculators
 
-Hours, time cards, overtime pay, PTO, paydays, raises and job offers. Copy a block and paste it into the HTML of your page.
+Hours, time cards, overtime pay, PTO, paydays, raises, job offers, unemployment and paid leave. Copy a block and paste it into the HTML of your page.
 
 [Back to the list](../README.md) · [How to add a calculator to your site](how-to-add.md) · [One state only](states.md)
 
@@ -23,6 +23,8 @@ Hours, time cards, overtime pay, PTO, paydays, raises and job offers. Copy a blo
 - [Payroll Calendar](#payroll-calendar)
 - [Raise Calculator](#raise-calculator)
 - [Job Offer Comparison Calculator](#job-offer-comparison-calculator)
+- [Unemployment Calculator](#unemployment-calculator)
+- [Paid Family and Maternity Leave Calculator](#paid-family-and-maternity-leave-calculator)
 
 ## Overtime Calculator
 
@@ -56,7 +58,7 @@ Weekly hours with lunch breaks and overtime. [Open it](https://usa-calculators.c
 Hours and minutes between two times. [Open it](https://usa-calculators.com/hours-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/hours-calculator/?by=0" title="Hours Calculator" width="100%" height="1050" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/hours-calculator/?by=0" title="Hours Calculator" width="100%" height="1350" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/hours-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -148,4 +150,22 @@ Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-of
 ```html
 <iframe src="https://usa-calculators.com/widget/job-offer-comparison-calculator/?by=0" title="Job Offer Comparison Calculator" width="100%" height="1750" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/job-offer-comparison-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
+```
+
+## Unemployment Calculator
+
+Weekly unemployment pay in any state. [Open it](https://usa-calculators.com/unemployment-calculator/) · [versions for some states](states.md)
+
+```html
+<iframe src="https://usa-calculators.com/widget/unemployment-calculator/?by=0" title="Unemployment Calculator" width="100%" height="1100" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/unemployment-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
+```
+
+## Paid Family and Maternity Leave Calculator
+
+Paid leave for a birth, family or illness, by state. [Open it](https://usa-calculators.com/paid-family-leave-calculator/) · [versions for some states](states.md)
+
+```html
+<iframe src="https://usa-calculators.com/widget/paid-family-leave-calculator/?by=0" title="Paid Family and Maternity Leave Calculator" width="100%" height="1100" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/paid-family-leave-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```

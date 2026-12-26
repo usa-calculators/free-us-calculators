@@ -15,9 +15,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/income-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/income-tax-calculator/",
-    "height": 1400,
+    "height": 1450,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/income-tax-calculator/?by=0\" title=\"Income Tax Calculator\" width=\"100%\" height=\"1400\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/income-tax-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/income-tax-calculator/?by=0\" title=\"Income Tax Calculator\" width=\"100%\" height=\"1450\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/income-tax-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Bonus Tax Calculator",
@@ -195,9 +195,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/hours-calculator/",
     "frame": "https://usa-calculators.com/widget/hours-calculator/",
-    "height": 1050,
+    "height": 1350,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/hours-calculator/?by=0\" title=\"Hours Calculator\" width=\"100%\" height=\"1050\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/hours-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/hours-calculator/?by=0\" title=\"Hours Calculator\" width=\"100%\" height=\"1350\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/hours-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Hourly to Salary Calculator",
@@ -300,14 +300,34 @@
     "code": "<iframe src=\"https://usa-calculators.com/widget/job-offer-comparison-calculator/?by=0\" title=\"Job Offer Comparison Calculator\" width=\"100%\" height=\"1750\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/job-offer-comparison-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
+    "name": "Unemployment Calculator",
+    "description": "Weekly unemployment pay in any state",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/unemployment-calculator/",
+    "frame": "https://usa-calculators.com/widget/unemployment-calculator/",
+    "height": 1100,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/unemployment-calculator/?by=0\" title=\"Unemployment Calculator\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/unemployment-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+  },
+  {
+    "name": "Paid Family and Maternity Leave Calculator",
+    "description": "Paid leave for a birth, family or illness, by state",
+    "topic": "Work and hours",
+    "page": "https://usa-calculators.com/paid-family-leave-calculator/",
+    "frame": "https://usa-calculators.com/widget/paid-family-leave-calculator/",
+    "height": 1100,
+    "state_versions": false,
+    "code": "<iframe src=\"https://usa-calculators.com/widget/paid-family-leave-calculator/?by=0\" title=\"Paid Family and Maternity Leave Calculator\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/paid-family-leave-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+  },
+  {
     "name": "Car Sales Tax Calculator",
     "description": "Sales tax and fees on a car, by state",
     "topic": "Car and driving",
     "page": "https://usa-calculators.com/car-sales-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/car-sales-tax-calculator/",
-    "height": 1700,
+    "height": 1800,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/car-sales-tax-calculator/?by=0\" title=\"Car Sales Tax Calculator\" width=\"100%\" height=\"1700\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/car-sales-tax-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/car-sales-tax-calculator/?by=0\" title=\"Car Sales Tax Calculator\" width=\"100%\" height=\"1800\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/car-sales-tax-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Tax, Title and License Calculator",
