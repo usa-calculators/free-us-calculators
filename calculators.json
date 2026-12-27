@@ -25,9 +25,9 @@
     "topic": "Paycheck and tax",
     "page": "https://usa-calculators.com/bonus-tax-calculator/",
     "frame": "https://usa-calculators.com/widget/bonus-tax-calculator/",
-    "height": 1500,
+    "height": 1750,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/bonus-tax-calculator/?by=0\" title=\"Bonus Tax Calculator\" width=\"100%\" height=\"1500\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/bonus-tax-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/bonus-tax-calculator/?by=0\" title=\"Bonus Tax Calculator\" width=\"100%\" height=\"1750\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/bonus-tax-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Paycheck Change Calculator",
@@ -165,9 +165,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/overtime-calculator/",
     "frame": "https://usa-calculators.com/widget/overtime-calculator/",
-    "height": 1300,
+    "height": 1350,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/?by=0\" title=\"Overtime Calculator\" width=\"100%\" height=\"1300\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/overtime-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/overtime-calculator/?by=0\" title=\"Overtime Calculator\" width=\"100%\" height=\"1350\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/overtime-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Minimum Wage by State",
@@ -175,9 +175,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/minimum-wage/",
     "frame": "https://usa-calculators.com/widget/minimum-wage/",
-    "height": 1150,
+    "height": 1200,
     "state_versions": true,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/minimum-wage/?by=0\" title=\"Minimum Wage by State\" width=\"100%\" height=\"1150\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/minimum-wage/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/minimum-wage/?by=0\" title=\"Minimum Wage by State\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/minimum-wage/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Time Card Calculator",
@@ -305,9 +305,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/unemployment-calculator/",
     "frame": "https://usa-calculators.com/widget/unemployment-calculator/",
-    "height": 1100,
+    "height": 1200,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/unemployment-calculator/?by=0\" title=\"Unemployment Calculator\" width=\"100%\" height=\"1100\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/unemployment-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/unemployment-calculator/?by=0\" title=\"Unemployment Calculator\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/unemployment-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Paid Family and Maternity Leave Calculator",
@@ -315,9 +315,9 @@
     "topic": "Work and hours",
     "page": "https://usa-calculators.com/paid-family-leave-calculator/",
     "frame": "https://usa-calculators.com/widget/paid-family-leave-calculator/",
-    "height": 1200,
+    "height": 1250,
     "state_versions": false,
-    "code": "<iframe src=\"https://usa-calculators.com/widget/paid-family-leave-calculator/?by=0\" title=\"Paid Family and Maternity Leave Calculator\" width=\"100%\" height=\"1200\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/paid-family-leave-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
+    "code": "<iframe src=\"https://usa-calculators.com/widget/paid-family-leave-calculator/?by=0\" title=\"Paid Family and Maternity Leave Calculator\" width=\"100%\" height=\"1250\" loading=\"lazy\" style=\"display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark\"></iframe>\n<p style=\"max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676\">Calculated with <a href=\"https://usa-calculators.com/paid-family-leave-calculator/\" style=\"color:inherit;font-weight:600;text-decoration:underline\">usa-calculators.com</a></p>"
   },
   {
     "name": "Car Sales Tax Calculator",

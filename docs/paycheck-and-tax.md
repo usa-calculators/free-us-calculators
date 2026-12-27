@@ -49,7 +49,7 @@ Federal and state income tax for the year. [Open it](https://usa-calculators.com
 How much of a bonus is withheld, by state. [Open it](https://usa-calculators.com/bonus-tax-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/bonus-tax-calculator/?by=0" title="Bonus Tax Calculator" width="100%" height="1500" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/bonus-tax-calculator/?by=0" title="Bonus Tax Calculator" width="100%" height="1750" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/bonus-tax-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 

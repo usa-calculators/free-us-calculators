@@ -31,7 +31,7 @@ Hours, time cards, overtime pay, PTO, paydays, raises, job offers, unemployment 
 Overtime pay with federal and state rules. [Open it](https://usa-calculators.com/overtime-calculator/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/overtime-calculator/?by=0" title="Overtime Calculator" width="100%" height="1300" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/overtime-calculator/?by=0" title="Overtime Calculator" width="100%" height="1350" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/overtime-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -40,7 +40,7 @@ Overtime pay with federal and state rules. [Open it](https://usa-calculators.com
 Current minimum wage in every state and the next increase. [Open it](https://usa-calculators.com/minimum-wage/) · [versions for one state](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/minimum-wage/?by=0" title="Minimum Wage by State" width="100%" height="1150" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/minimum-wage/?by=0" title="Minimum Wage by State" width="100%" height="1200" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/minimum-wage/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -157,7 +157,7 @@ Two job offers after tax, by state. [Open it](https://usa-calculators.com/job-of
 Weekly unemployment pay in any state. [Open it](https://usa-calculators.com/unemployment-calculator/) · [versions for some states](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/unemployment-calculator/?by=0" title="Unemployment Calculator" width="100%" height="1100" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/unemployment-calculator/?by=0" title="Unemployment Calculator" width="100%" height="1200" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/unemployment-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -166,6 +166,6 @@ Weekly unemployment pay in any state. [Open it](https://usa-calculators.com/unem
 Paid leave for a birth, family or illness, by state. [Open it](https://usa-calculators.com/paid-family-leave-calculator/) · [versions for some states](states.md)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/paid-family-leave-calculator/?by=0" title="Paid Family and Maternity Leave Calculator" width="100%" height="1200" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/paid-family-leave-calculator/?by=0" title="Paid Family and Maternity Leave Calculator" width="100%" height="1250" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/paid-family-leave-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```

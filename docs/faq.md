@@ -19,7 +19,7 @@ No. Copy the code and paste it.
 
 ## Can I show only one state?
 
-Yes, for six calculators: paycheck, income tax, bonus tax, overtime, minimum wage and car sales tax. See [states](states.md).
+Yes, for six calculators: paycheck, income tax, bonus tax, overtime, minimum wage and car sales tax. The unemployment and paid leave calculators have versions for some states so far. See [states](states.md).
 
 ## Who updates the tax rates?
 
