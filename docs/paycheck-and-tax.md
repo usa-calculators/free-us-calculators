@@ -103,7 +103,7 @@ Unused vacation payout after tax, by state. [Open it](https://usa-calculators.co
 The federal overtime deduction, 2025–2028. [Open it](https://usa-calculators.com/no-tax-on-overtime-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/no-tax-on-overtime-calculator/?by=0" title="No Tax on Overtime Calculator" width="100%" height="1050" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/no-tax-on-overtime-calculator/?by=0" title="No Tax on Overtime Calculator" width="100%" height="1350" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/no-tax-on-overtime-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
@@ -112,7 +112,7 @@ The federal overtime deduction, 2025–2028. [Open it](https://usa-calculators.c
 The federal tips deduction, 2025–2028. [Open it](https://usa-calculators.com/no-tax-on-tips-calculator/)
 
 ```html
-<iframe src="https://usa-calculators.com/widget/no-tax-on-tips-calculator/?by=0" title="No Tax on Tips Calculator" width="100%" height="1000" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
+<iframe src="https://usa-calculators.com/widget/no-tax-on-tips-calculator/?by=0" title="No Tax on Tips Calculator" width="100%" height="1200" loading="lazy" style="display:block;margin:0 auto;border:0;width:100%;max-width:760px;color-scheme:light dark"></iframe>
 <p style="max-width:760px;margin:4px auto 24px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:#767676">Calculated with <a href="https://usa-calculators.com/no-tax-on-tips-calculator/" style="color:inherit;font-weight:600;text-decoration:underline">usa-calculators.com</a></p>
 ```
 
